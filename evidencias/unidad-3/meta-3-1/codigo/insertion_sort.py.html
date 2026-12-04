@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>insertion_sort.py | Portafolio EDA - Daniel De Jesus Soto Lopez</title>
+<meta name="description" content="Código fuente insertion_sort.py">
+<link rel="stylesheet" href="../../../../assets/css/styles.css">
+<link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="marca" href="../../../../index.html">
+      <span class="marca-sello">EDA</span>
+      <span class="marca-texto">Portafolio digital<small>Daniel De Jesus Soto Lopez</small></span>
+    </a>
+    <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">Menú</button>
+    <nav aria-label="Navegación principal">
+      <ul class="menu" id="menu-principal"><li><a href="../../../../index.html">Inicio</a></li><li><a href="../../../../index.html#unidades">Unidades</a></li><li><a href="../../../../evidencias.html">Evidencias</a></li><li><a href="../../../../reflexion.html">Reflexión</a></li><li><a href="../../../../referencias.html">Referencias</a></li></ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+<div class="contenedor">
+<p class="migas"><a href="../../../../index.html">Inicio</a> / <a href="../../../../unidad-3.html#meta-3-1">Meta 3.1</a> / insertion_sort.py</p>
+<section class="seccion">
+<h1 class="titulo-seccion">insertion_sort.py</h1>
+<p>Meta 3.1. Archivo fuente original, 18 líneas. GitHub Pages no ejecuta Python: para probarlo, descárgalo y ejecútalo localmente con <code>py insertion_sort.py</code> junto con los demás archivos de la misma carpeta.</p>
+<div class="botones"><a class="boton principal" href="insertion_sort.py" download>Descargar insertion_sort.py</a><a class="boton" href="../../../../unidad-3.html#meta-3-1">Volver a la actividad</a></div>
+<pre class="visor"><code><span class="ln">def insertion_sort(datos):</span><span class="ln">    # Ordena con Insertion Sort</span><span class="ln">    for i in range(1, len(datos)):</span><span class="ln">        valor = datos[i]</span><span class="ln">        j = i - 1</span><span class="ln">        # Desplaza a la derecha los mayores que valor</span><span class="ln">        while j &gt;= 0 and datos[j] &gt; valor:</span><span class="ln">            datos[j + 1] = datos[j]</span><span class="ln">            j -= 1</span><span class="ln">        # Inserta el valor en su posicion</span><span class="ln">        datos[j + 1] = valor</span><span class="ln">    return datos</span><span class="ln"> </span><span class="ln"> </span><span class="ln">if __name__ == &quot;__main__&quot;:</span><span class="ln">    lista = [5, 3, 8, 4, 2]</span><span class="ln">    print(&quot;Lista original:&quot;, lista)</span><span class="ln">    print(&quot;Insertion Sort:&quot;, insertion_sort(lista[:]))</span></code></pre>
+</section></div>
+</main>
+<footer class="pie">
+  <div class="contenedor">
+    <p>Universidad Autónoma de Baja California · Facultad de Ciencias de la Ingeniería y Tecnología<br>Licenciatura en Desarrollo de Software · Estructura de Datos y Algoritmos · Docente: Abigail Moreno Cabrera</p>
+    <p>Daniel De Jesus Soto Lopez · Portafolio digital, Meta 5.2 · 2026</p>
+  </div>
+</footer>
+<script src="../../../../assets/js/main.js"></script>
+</body>
+</html>

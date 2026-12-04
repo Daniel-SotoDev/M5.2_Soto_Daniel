@@ -1,0 +1,26 @@
+test_busqueda_secuencial_equivalente (test_tabla_hash.PruebasComparacion.test_busqueda_secuencial_equivalente) ... ok
+test_factor_carga (test_tabla_hash.PruebasFactorCargaYRehashing.test_factor_carga) ... ok
+test_redimensionamiento (test_tabla_hash.PruebasFactorCargaYRehashing.test_redimensionamiento) ... ok
+test_registros_conservados_despues_del_rehashing (test_tabla_hash.PruebasFactorCargaYRehashing.test_registros_conservados_despues_del_rehashing) ... ok
+test_rehashing_recalcula_indices (test_tabla_hash.PruebasFactorCargaYRehashing.test_rehashing_recalcula_indices) ... ok
+test_sin_redimensionar_en_el_umbral (test_tabla_hash.PruebasFactorCargaYRehashing.test_sin_redimensionar_en_el_umbral) ... ok
+test_tabla_fija_no_redimensiona (test_tabla_hash.PruebasFactorCargaYRehashing.test_tabla_fija_no_redimensiona) ... ok
+test_actualizacion (test_tabla_hash.PruebasOperaciones.test_actualizacion) ... ok
+test_actualizacion_parcial (test_tabla_hash.PruebasOperaciones.test_actualizacion_parcial) ... ok
+test_actualizar_inexistente (test_tabla_hash.PruebasOperaciones.test_actualizar_inexistente) ... ok
+test_busqueda_existente (test_tabla_hash.PruebasOperaciones.test_busqueda_existente) ... ok
+test_busqueda_inexistente (test_tabla_hash.PruebasOperaciones.test_busqueda_inexistente) ... ok
+test_busqueda_solo_revisa_su_cubeta (test_tabla_hash.PruebasOperaciones.test_busqueda_solo_revisa_su_cubeta) ... ok
+test_codigo_invalido (test_tabla_hash.PruebasOperaciones.test_codigo_invalido) ... ok
+test_colision (test_tabla_hash.PruebasOperaciones.test_colision) ... ok
+test_duplicado_rechazado (test_tabla_hash.PruebasOperaciones.test_duplicado_rechazado) ... ok
+test_eliminacion_en_cadena (test_tabla_hash.PruebasOperaciones.test_eliminacion_en_cadena) ... ok
+test_eliminar_inexistente (test_tabla_hash.PruebasOperaciones.test_eliminar_inexistente) ... ok
+test_eliminar_y_reinsertar (test_tabla_hash.PruebasOperaciones.test_eliminar_y_reinsertar) ... ok
+test_insercion (test_tabla_hash.PruebasOperaciones.test_insercion) ... ok
+test_precio_negativo (test_tabla_hash.PruebasOperaciones.test_precio_negativo) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.013s
+
+OK

@@ -1,0 +1,241 @@
+escenario,distribucion,tamano,algoritmo,caso,objetivo,indice_encontrado,sondeos,componente,repeticiones,mediana_ns,promedio_ns,minimo_ns,maximo_ns
+A. Ordenados,Uniforme,1000,Secuencial,Inicio (1 %),96,10,11,busqueda,50,2400,2514,1800,5000
+A. Ordenados,Uniforme,1000,Secuencial,Centro (50 %),4978,500,501,busqueda,50,58300,52360,31900,116300
+A. Ordenados,Uniforme,1000,Secuencial,Final (99 %),9926,989,990,busqueda,50,67900,68452,66600,92100
+A. Ordenados,Uniforme,1000,Secuencial,Inexistente,5002,-1,1000,busqueda,50,68200,70884,67700,113800
+A. Ordenados,Uniforme,1000,Binaria,Inicio (1 %),96,10,8,busqueda,50,3800,3774,3000,5200
+A. Ordenados,Uniforme,1000,Binaria,Centro (50 %),4978,500,9,busqueda,50,5000,4532,2500,6100
+A. Ordenados,Uniforme,1000,Binaria,Final (99 %),9926,989,10,busqueda,50,5450,4814,2800,6400
+A. Ordenados,Uniforme,1000,Binaria,Inexistente,5002,-1,10,busqueda,50,3000,3324,2800,6200
+A. Ordenados,Uniforme,1000,Interpolada,Inicio (1 %),96,10,3,busqueda,50,2100,2362,1900,4400
+A. Ordenados,Uniforme,1000,Interpolada,Centro (50 %),4978,500,2,busqueda,50,1500,1808,1400,3300
+A. Ordenados,Uniforme,1000,Interpolada,Final (99 %),9926,989,2,busqueda,50,2750,2616,1500,3600
+A. Ordenados,Uniforme,1000,Interpolada,Inexistente,5002,-1,2,busqueda,50,2600,2712,2200,4100
+B. Desordenados,Uniforme,1000,Secuencial,Inicio (1 %),4728,10,11,busqueda,50,2300,2306,1200,4800
+B. Desordenados,Uniforme,1000,Secuencial,Centro (50 %),2170,500,501,busqueda,50,36500,47966,35800,222000
+B. Desordenados,Uniforme,1000,Secuencial,Final (99 %),6625,989,990,busqueda,50,82600,101876,80600,230600
+B. Desordenados,Uniforme,1000,Secuencial,Inexistente,5002,-1,1000,busqueda,50,85700,88542,84300,127500
+B. Desordenados,Uniforme,1000,Ordenamiento + binaria,Inicio (1 %),4728,478,10,ordenamiento,50,195300,220380,158100,495900
+B. Desordenados,Uniforme,1000,Ordenamiento + binaria,Inicio (1 %),4728,478,10,busqueda,50,3950,5622,3400,16600
+B. Desordenados,Uniforme,1000,Ordenamiento + binaria,Inicio (1 %),4728,478,10,total,50,200750,226002,161800,510300
+B. Desordenados,Uniforme,1000,Ordenamiento + binaria,Centro (50 %),2170,213,8,ordenamiento,50,185250,209152,156700,598700
+B. Desordenados,Uniforme,1000,Ordenamiento + binaria,Centro (50 %),2170,213,8,busqueda,50,3350,6504,2500,104800
+B. Desordenados,Uniforme,1000,Ordenamiento + binaria,Centro (50 %),2170,213,8,total,50,189600,215656,159700,612400
+B. Desordenados,Uniforme,1000,Ordenamiento + binaria,Final (99 %),6625,648,10,ordenamiento,50,245050,274212,202200,892600
+B. Desordenados,Uniforme,1000,Ordenamiento + binaria,Final (99 %),6625,648,10,busqueda,50,7350,8080,4200,14100
+B. Desordenados,Uniforme,1000,Ordenamiento + binaria,Final (99 %),6625,648,10,total,50,252550,282292,208800,906700
+B. Desordenados,Uniforme,1000,Ordenamiento + binaria,Inexistente,5002,-1,10,ordenamiento,50,184500,237042,158400,738500
+B. Desordenados,Uniforme,1000,Ordenamiento + binaria,Inexistente,5002,-1,10,busqueda,50,3900,8538,3500,83400
+B. Desordenados,Uniforme,1000,Ordenamiento + binaria,Inexistente,5002,-1,10,total,50,188250,245580,162800,751700
+B. Desordenados,Uniforme,1000,Ordenamiento + interpolada,Inicio (1 %),4728,478,3,ordenamiento,50,273800,290202,203000,472300
+B. Desordenados,Uniforme,1000,Ordenamiento + interpolada,Inicio (1 %),4728,478,3,busqueda,50,6800,7946,4900,23300
+B. Desordenados,Uniforme,1000,Ordenamiento + interpolada,Inicio (1 %),4728,478,3,total,50,280050,298148,208400,486200
+B. Desordenados,Uniforme,1000,Ordenamiento + interpolada,Centro (50 %),2170,213,3,ordenamiento,50,198550,210960,176100,336800
+B. Desordenados,Uniforme,1000,Ordenamiento + interpolada,Centro (50 %),2170,213,3,busqueda,50,4150,4670,2700,14000
+B. Desordenados,Uniforme,1000,Ordenamiento + interpolada,Centro (50 %),2170,213,3,total,50,202850,215630,180900,350800
+B. Desordenados,Uniforme,1000,Ordenamiento + interpolada,Final (99 %),6625,648,2,ordenamiento,50,200950,224168,144200,560000
+B. Desordenados,Uniforme,1000,Ordenamiento + interpolada,Final (99 %),6625,648,2,busqueda,50,3950,5936,1700,94600
+B. Desordenados,Uniforme,1000,Ordenamiento + interpolada,Final (99 %),6625,648,2,total,50,205100,230104,146400,571000
+B. Desordenados,Uniforme,1000,Ordenamiento + interpolada,Inexistente,5002,-1,2,ordenamiento,50,267500,270594,203700,431400
+B. Desordenados,Uniforme,1000,Ordenamiento + interpolada,Inexistente,5002,-1,2,busqueda,50,5200,6422,3700,39900
+B. Desordenados,Uniforme,1000,Ordenamiento + interpolada,Inexistente,5002,-1,2,total,50,272850,277016,208300,445700
+C. Ordenados,No uniforme (i^3),1000,Binaria,Inicio (1 %),1000,10,8,busqueda,50,4000,3938,3000,4600
+C. Ordenados,No uniforme (i^3),1000,Binaria,Centro (50 %),125000000,500,9,busqueda,50,5400,5344,3500,6900
+C. Ordenados,No uniforme (i^3),1000,Binaria,Final (99 %),967361669,989,10,busqueda,50,6000,6046,3800,11900
+C. Ordenados,No uniforme (i^3),1000,Binaria,Inexistente,498501499,-1,10,busqueda,50,6300,6284,4300,13300
+C. Ordenados,No uniforme (i^3),1000,Interpolada,Inicio (1 %),1000,10,11,busqueda,50,12200,12498,10200,30000
+C. Ordenados,No uniforme (i^3),1000,Interpolada,Centro (50 %),125000000,500,14,busqueda,50,20650,20594,18200,25400
+C. Ordenados,No uniforme (i^3),1000,Interpolada,Final (99 %),967361669,989,3,busqueda,50,4800,4756,3800,5400
+C. Ordenados,No uniforme (i^3),1000,Interpolada,Inexistente,498501499,-1,5,busqueda,50,7800,7664,6100,9700
+A. Ordenados,Uniforme,10000,Secuencial,Inicio (1 %),1064,100,101,busqueda,50,4200,4260,4100,5400
+A. Ordenados,Uniforme,10000,Secuencial,Centro (50 %),51110,5000,5001,busqueda,50,286800,370362,239100,1007100
+A. Ordenados,Uniforme,10000,Secuencial,Final (99 %),98925,9899,9900,busqueda,50,551100,658034,413800,1592200
+A. Ordenados,Uniforme,10000,Secuencial,Inexistente,50004,-1,10000,busqueda,50,747200,844622,682100,1518200
+A. Ordenados,Uniforme,10000,Binaria,Inicio (1 %),1064,100,14,busqueda,50,3600,3634,3300,4600
+A. Ordenados,Uniforme,10000,Binaria,Centro (50 %),51110,5000,13,busqueda,50,3450,3508,3300,4300
+A. Ordenados,Uniforme,10000,Binaria,Final (99 %),98925,9899,13,busqueda,50,6150,6272,5200,8600
+A. Ordenados,Uniforme,10000,Binaria,Inexistente,50004,-1,13,busqueda,50,6700,10260,5600,134900
+A. Ordenados,Uniforme,10000,Interpolada,Inicio (1 %),1064,100,3,busqueda,50,3250,3370,2700,5300
+A. Ordenados,Uniforme,10000,Interpolada,Centro (50 %),51110,5000,4,busqueda,50,5250,5344,4000,13600
+A. Ordenados,Uniforme,10000,Interpolada,Final (99 %),98925,9899,3,busqueda,50,4000,3678,2000,5200
+A. Ordenados,Uniforme,10000,Interpolada,Inexistente,50004,-1,4,busqueda,50,3100,3516,2800,6000
+B. Desordenados,Uniforme,10000,Secuencial,Inicio (1 %),91480,100,101,busqueda,50,11250,11232,10200,12900
+B. Desordenados,Uniforme,10000,Secuencial,Centro (50 %),34483,5000,5001,busqueda,50,453500,553262,412700,1571600
+B. Desordenados,Uniforme,10000,Secuencial,Final (99 %),50040,9899,9900,busqueda,50,1295500,1322176,884400,2297800
+B. Desordenados,Uniforme,10000,Secuencial,Inexistente,50004,-1,10000,busqueda,50,913800,1051934,826400,1732700
+B. Desordenados,Uniforme,10000,Ordenamiento + binaria,Inicio (1 %),91480,9154,13,ordenamiento,50,3172800,2849374,1483200,4998500
+B. Desordenados,Uniforme,10000,Ordenamiento + binaria,Inicio (1 %),91480,9154,13,busqueda,50,7550,9550,2700,43000
+B. Desordenados,Uniforme,10000,Ordenamiento + binaria,Inicio (1 %),91480,9154,13,total,50,3178350,2858924,1488100,5012600
+B. Desordenados,Uniforme,10000,Ordenamiento + binaria,Centro (50 %),34483,3376,14,ordenamiento,50,1243650,1421468,1215300,3204600
+B. Desordenados,Uniforme,10000,Ordenamiento + binaria,Centro (50 %),34483,3376,14,busqueda,50,2450,3822,2000,11100
+B. Desordenados,Uniforme,10000,Ordenamiento + binaria,Centro (50 %),34483,3376,14,total,50,1245650,1425290,1217500,3213500
+B. Desordenados,Uniforme,10000,Ordenamiento + binaria,Final (99 %),50040,4888,13,ordenamiento,50,2986450,3090284,1357200,5860700
+B. Desordenados,Uniforme,10000,Ordenamiento + binaria,Final (99 %),50040,4888,13,busqueda,50,6150,7946,2300,18100
+B. Desordenados,Uniforme,10000,Ordenamiento + binaria,Final (99 %),50040,4888,13,total,50,2992150,3098230,1359600,5878200
+B. Desordenados,Uniforme,10000,Ordenamiento + binaria,Inexistente,50004,-1,13,ordenamiento,50,1901550,2414746,1232600,5126100
+B. Desordenados,Uniforme,10000,Ordenamiento + binaria,Inexistente,50004,-1,13,busqueda,50,6800,8492,2300,19100
+B. Desordenados,Uniforme,10000,Ordenamiento + binaria,Inexistente,50004,-1,13,total,50,1910200,2423238,1234900,5144500
+B. Desordenados,Uniforme,10000,Ordenamiento + interpolada,Inicio (1 %),91480,9154,4,ordenamiento,50,1716300,1983590,1226500,7170400
+B. Desordenados,Uniforme,10000,Ordenamiento + interpolada,Inicio (1 %),91480,9154,4,busqueda,50,5350,9106,1700,165000
+B. Desordenados,Uniforme,10000,Ordenamiento + interpolada,Inicio (1 %),91480,9154,4,total,50,1722900,1992696,1228200,7181100
+B. Desordenados,Uniforme,10000,Ordenamiento + interpolada,Centro (50 %),34483,3376,4,ordenamiento,50,2077300,2159524,1308600,4551400
+B. Desordenados,Uniforme,10000,Ordenamiento + interpolada,Centro (50 %),34483,3376,4,busqueda,50,3950,5870,1800,15700
+B. Desordenados,Uniforme,10000,Ordenamiento + interpolada,Centro (50 %),34483,3376,4,total,50,2081700,2165394,1310800,4562600
+B. Desordenados,Uniforme,10000,Ordenamiento + interpolada,Final (99 %),50040,4888,5,ordenamiento,50,2989600,2722344,1336500,4939000
+B. Desordenados,Uniforme,10000,Ordenamiento + interpolada,Final (99 %),50040,4888,5,busqueda,50,4950,7886,2000,38200
+B. Desordenados,Uniforme,10000,Ordenamiento + interpolada,Final (99 %),50040,4888,5,total,50,2993500,2730230,1338700,4958300
+B. Desordenados,Uniforme,10000,Ordenamiento + interpolada,Inexistente,50004,-1,4,ordenamiento,50,3022450,2947088,1435900,5282900
+B. Desordenados,Uniforme,10000,Ordenamiento + interpolada,Inexistente,50004,-1,4,busqueda,50,5200,7064,1700,20800
+B. Desordenados,Uniforme,10000,Ordenamiento + interpolada,Inexistente,50004,-1,4,total,50,3027600,2954152,1437900,5303700
+C. Ordenados,No uniforme (i^3),10000,Binaria,Inicio (1 %),1000000,100,14,busqueda,50,3700,3800,3500,4900
+C. Ordenados,No uniforme (i^3),10000,Binaria,Centro (50 %),125000000000,5000,13,busqueda,50,7350,6284,3800,9500
+C. Ordenados,No uniforme (i^3),10000,Binaria,Final (99 %),970004999699,9899,13,busqueda,50,7150,6392,3800,9600
+C. Ordenados,No uniforme (i^3),10000,Binaria,Inexistente,499850014999,-1,14,busqueda,50,4500,6406,4200,10500
+C. Ordenados,No uniforme (i^3),10000,Interpolada,Inicio (1 %),1000000,100,101,busqueda,50,64350,76572,60300,158300
+C. Ordenados,No uniforme (i^3),10000,Interpolada,Centro (50 %),125000000000,5000,18,busqueda,50,17200,21482,16900,109900
+C. Ordenados,No uniforme (i^3),10000,Interpolada,Final (99 %),970004999699,9899,4,busqueda,50,8300,8984,4800,44700
+C. Ordenados,No uniforme (i^3),10000,Interpolada,Inexistente,499850014999,-1,8,busqueda,50,8700,8774,8400,13700
+A. Ordenados,Uniforme,100000,Secuencial,Inicio (1 %),9704,1000,1001,busqueda,30,48950,44213.3,29600,60800
+A. Ordenados,Uniforme,100000,Secuencial,Centro (50 %),498721,50000,50001,busqueda,30,2765200,2843506.7,2122000,4460200
+A. Ordenados,Uniforme,100000,Secuencial,Final (99 %),989928,98999,99000,busqueda,30,8613150,7940300,4428800,10600700
+A. Ordenados,Uniforme,100000,Secuencial,Inexistente,500023,-1,100000,busqueda,30,4747050,5600126.7,4359600,11391800
+A. Ordenados,Uniforme,100000,Binaria,Inicio (1 %),9704,1000,16,busqueda,30,3000,11553.3,2000,225300
+A. Ordenados,Uniforme,100000,Binaria,Centro (50 %),498721,50000,16,busqueda,30,3150,3926.7,1900,25400
+A. Ordenados,Uniforme,100000,Binaria,Final (99 %),989928,98999,17,busqueda,30,2200,2763.3,2100,9900
+A. Ordenados,Uniforme,100000,Binaria,Inexistente,500023,-1,17,busqueda,30,3900,3703.3,2200,5100
+A. Ordenados,Uniforme,100000,Interpolada,Inicio (1 %),9704,1000,4,busqueda,30,2650,2850,1300,19000
+A. Ordenados,Uniforme,100000,Interpolada,Centro (50 %),498721,50000,2,busqueda,30,1750,1750,1400,2300
+A. Ordenados,Uniforme,100000,Interpolada,Final (99 %),989928,98999,3,busqueda,30,1100,1093.3,1000,1400
+A. Ordenados,Uniforme,100000,Interpolada,Inexistente,500023,-1,6,busqueda,30,3700,7610,2800,104400
+B. Desordenados,Uniforme,100000,Secuencial,Inicio (1 %),257229,1000,1001,busqueda,30,72550,72150,57200,91800
+B. Desordenados,Uniforme,100000,Secuencial,Centro (50 %),135230,50000,50001,busqueda,30,6288950,7408036.7,5417600,11654400
+B. Desordenados,Uniforme,100000,Secuencial,Final (99 %),199343,98999,99000,busqueda,30,15630650,18475746.7,11324900,28475100
+B. Desordenados,Uniforme,100000,Secuencial,Inexistente,500023,-1,100000,busqueda,30,18137450,17611140,13302000,23125700
+B. Desordenados,Uniforme,100000,Ordenamiento + binaria,Inicio (1 %),257229,25744,16,ordenamiento,30,44588650,48901900,31501300,74566200
+B. Desordenados,Uniforme,100000,Ordenamiento + binaria,Inicio (1 %),257229,25744,16,busqueda,30,12950,14810,9600,29100
+B. Desordenados,Uniforme,100000,Ordenamiento + binaria,Inicio (1 %),257229,25744,16,total,30,44600600,48916710,31510900,74582500
+B. Desordenados,Uniforme,100000,Ordenamiento + binaria,Centro (50 %),135230,13639,14,ordenamiento,30,48010650,49663890,31113800,78096700
+B. Desordenados,Uniforme,100000,Ordenamiento + binaria,Centro (50 %),135230,13639,14,busqueda,30,14500,17623.3,9400,55400
+B. Desordenados,Uniforme,100000,Ordenamiento + binaria,Centro (50 %),135230,13639,14,total,30,48041050,49681513.3,31123200,78124200
+B. Desordenados,Uniforme,100000,Ordenamiento + binaria,Final (99 %),199343,20064,16,ordenamiento,30,55413300,58875510,32769800,83861400
+B. Desordenados,Uniforme,100000,Ordenamiento + binaria,Final (99 %),199343,20064,16,busqueda,30,18550,18633.3,8700,38300
+B. Desordenados,Uniforme,100000,Ordenamiento + binaria,Final (99 %),199343,20064,16,total,30,55435950,58894143.3,32778500,83891900
+B. Desordenados,Uniforme,100000,Ordenamiento + binaria,Inexistente,500023,-1,17,ordenamiento,30,51988900,54386943.3,32808200,97590300
+B. Desordenados,Uniforme,100000,Ordenamiento + binaria,Inexistente,500023,-1,17,busqueda,30,16600,16846.7,10100,35600
+B. Desordenados,Uniforme,100000,Ordenamiento + binaria,Inexistente,500023,-1,17,total,30,52009250,54403790,32819300,97614600
+B. Desordenados,Uniforme,100000,Ordenamiento + interpolada,Inicio (1 %),257229,25744,4,ordenamiento,30,39700600,42674056.7,31324300,75591800
+B. Desordenados,Uniforme,100000,Ordenamiento + interpolada,Inicio (1 %),257229,25744,4,busqueda,30,11300,13146.7,6600,29600
+B. Desordenados,Uniforme,100000,Ordenamiento + interpolada,Inicio (1 %),257229,25744,4,total,30,39710550,42687203.3,31330900,75611200
+B. Desordenados,Uniforme,100000,Ordenamiento + interpolada,Centro (50 %),135230,13639,3,ordenamiento,30,40230950,42356633.3,31678000,65016100
+B. Desordenados,Uniforme,100000,Ordenamiento + interpolada,Centro (50 %),135230,13639,3,busqueda,30,10850,12216.7,8500,18700
+B. Desordenados,Uniforme,100000,Ordenamiento + interpolada,Centro (50 %),135230,13639,3,total,30,40241100,42368850,31687700,65031800
+B. Desordenados,Uniforme,100000,Ordenamiento + interpolada,Final (99 %),199343,20064,4,ordenamiento,30,36203900,37573393.3,31210400,53765200
+B. Desordenados,Uniforme,100000,Ordenamiento + interpolada,Final (99 %),199343,20064,4,busqueda,30,10800,11990,10000,26000
+B. Desordenados,Uniforme,100000,Ordenamiento + interpolada,Final (99 %),199343,20064,4,total,30,36215300,37585383.3,31221700,53775700
+B. Desordenados,Uniforme,100000,Ordenamiento + interpolada,Inexistente,500023,-1,6,ordenamiento,30,44014850,47036193.3,31988300,76022700
+B. Desordenados,Uniforme,100000,Ordenamiento + interpolada,Inexistente,500023,-1,6,busqueda,30,13800,14940,10700,24600
+B. Desordenados,Uniforme,100000,Ordenamiento + interpolada,Inexistente,500023,-1,6,total,30,44031150,47051133.3,31999300,76039800
+C. Ordenados,No uniforme (i^3),100000,Binaria,Inicio (1 %),1000000000,1000,16,busqueda,30,3600,3633.3,3200,5000
+C. Ordenados,No uniforme (i^3),100000,Binaria,Centro (50 %),125000000000000,50000,16,busqueda,30,3200,3233.3,3000,4000
+C. Ordenados,No uniforme (i^3),100000,Binaria,Final (99 %),970269597296999,98999,17,busqueda,30,3700,3760,3600,4600
+C. Ordenados,No uniforme (i^3),100000,Binaria,Inexistente,499985000149999,-1,17,busqueda,30,3600,3633.3,3400,4500
+C. Ordenados,No uniforme (i^3),100000,Interpolada,Inicio (1 %),1000000000,1000,1001,busqueda,30,407400,513110,289500,1361700
+C. Ordenados,No uniforme (i^3),100000,Interpolada,Centro (50 %),125000000000000,50000,22,busqueda,30,23600,22486.7,14500,25700
+C. Ordenados,No uniforme (i^3),100000,Interpolada,Final (99 %),970269597296999,98999,4,busqueda,30,2800,3500,2600,5800
+C. Ordenados,No uniforme (i^3),100000,Interpolada,Inexistente,499985000149999,-1,9,busqueda,30,6250,7423.3,6000,13100
+A. Ordenados,Uniforme,500000,Secuencial,Inicio (1 %),48835,5000,5001,busqueda,20,170000,181060,166800,236300
+A. Ordenados,Uniforme,500000,Secuencial,Centro (50 %),2497506,250000,250001,busqueda,20,35253400,35925515,28447100,58260900
+A. Ordenados,Uniforme,500000,Secuencial,Final (99 %),4949894,494999,495000,busqueda,20,80053500,87121065,65996800,120578300
+A. Ordenados,Uniforme,500000,Secuencial,Inexistente,2500002,-1,500000,busqueda,20,78617000,82549805,57354700,118250000
+A. Ordenados,Uniforme,500000,Binaria,Inicio (1 %),48835,5000,19,busqueda,20,2900,2925,2800,3200
+A. Ordenados,Uniforme,500000,Binaria,Centro (50 %),2497506,250000,18,busqueda,20,2900,3100,2300,4300
+A. Ordenados,Uniforme,500000,Binaria,Final (99 %),4949894,494999,18,busqueda,20,4250,3945,2100,4800
+A. Ordenados,Uniforme,500000,Binaria,Inexistente,2500002,-1,19,busqueda,20,4200,6570,3900,51000
+A. Ordenados,Uniforme,500000,Interpolada,Inicio (1 %),48835,5000,4,busqueda,20,2450,2585,1200,7300
+A. Ordenados,Uniforme,500000,Interpolada,Centro (50 %),2497506,250000,7,busqueda,20,2500,2615,2300,5200
+A. Ordenados,Uniforme,500000,Interpolada,Final (99 %),4949894,494999,3,busqueda,20,2350,2585,1700,7600
+A. Ordenados,Uniforme,500000,Interpolada,Inexistente,2500002,-1,4,busqueda,20,3500,3400,2900,3900
+B. Desordenados,Uniforme,500000,Secuencial,Inicio (1 %),4223049,5000,5001,busqueda,20,212600,242835,191100,594500
+B. Desordenados,Uniforme,500000,Secuencial,Centro (50 %),4651020,250000,250001,busqueda,20,40172600,41291160,29465000,58523300
+B. Desordenados,Uniforme,500000,Secuencial,Final (99 %),2460537,494999,495000,busqueda,20,73932050,79359610,64860100,119963800
+B. Desordenados,Uniforme,500000,Secuencial,Inexistente,2500002,-1,500000,busqueda,20,167140550,170708605,153938400,188065400
+B. Desordenados,Uniforme,500000,Ordenamiento + binaria,Inicio (1 %),4223049,422390,18,ordenamiento,20,537966750,485087205,179364900,609592800
+B. Desordenados,Uniforme,500000,Ordenamiento + binaria,Inicio (1 %),4223049,422390,18,busqueda,20,26250,26630,9000,52000
+B. Desordenados,Uniforme,500000,Ordenamiento + binaria,Inicio (1 %),4223049,422390,18,total,20,537992350,485113835,179375500,609629700
+B. Desordenados,Uniforme,500000,Ordenamiento + binaria,Centro (50 %),4651020,464975,17,ordenamiento,20,541463050,539998560,430735100,618033200
+B. Desordenados,Uniforme,500000,Ordenamiento + binaria,Centro (50 %),4651020,464975,17,busqueda,20,26850,27390,18100,48800
+B. Desordenados,Uniforme,500000,Ordenamiento + binaria,Centro (50 %),4651020,464975,17,total,20,541492000,540025950,430754600,618064200
+B. Desordenados,Uniforme,500000,Ordenamiento + binaria,Final (99 %),2460537,246304,19,ordenamiento,20,289110450,286918195,209377400,444093400
+B. Desordenados,Uniforme,500000,Ordenamiento + binaria,Final (99 %),2460537,246304,19,busqueda,20,18450,20760,11400,71300
+B. Desordenados,Uniforme,500000,Ordenamiento + binaria,Final (99 %),2460537,246304,19,total,20,289151800,286938955,209390000,444108900
+B. Desordenados,Uniforme,500000,Ordenamiento + binaria,Inexistente,2500002,-1,19,ordenamiento,20,291095750,310853175,247344100,447084100
+B. Desordenados,Uniforme,500000,Ordenamiento + binaria,Inexistente,2500002,-1,19,busqueda,20,16800,17560,11300,29600
+B. Desordenados,Uniforme,500000,Ordenamiento + binaria,Inexistente,2500002,-1,19,total,20,291109400,310870735,247363700,447100400
+B. Desordenados,Uniforme,500000,Ordenamiento + interpolada,Inicio (1 %),4223049,422390,3,ordenamiento,20,310970700,378583715,220137300,606176000
+B. Desordenados,Uniforme,500000,Ordenamiento + interpolada,Inicio (1 %),4223049,422390,3,busqueda,20,15150,24720,9400,188500
+B. Desordenados,Uniforme,500000,Ordenamiento + interpolada,Inicio (1 %),4223049,422390,3,total,20,310983900,378608435,220148600,606190100
+B. Desordenados,Uniforme,500000,Ordenamiento + interpolada,Centro (50 %),4651020,464975,4,ordenamiento,20,380672700,404462605,184827200,626947800
+B. Desordenados,Uniforme,500000,Ordenamiento + interpolada,Centro (50 %),4651020,464975,4,busqueda,20,16100,18985,9900,34100
+B. Desordenados,Uniforme,500000,Ordenamiento + interpolada,Centro (50 %),4651020,464975,4,total,20,380692300,404481590,184837100,626970700
+B. Desordenados,Uniforme,500000,Ordenamiento + interpolada,Final (99 %),2460537,246304,3,ordenamiento,20,545837100,545487820,504593900,589767600
+B. Desordenados,Uniforme,500000,Ordenamiento + interpolada,Final (99 %),2460537,246304,3,busqueda,20,21400,22740,18100,33400
+B. Desordenados,Uniforme,500000,Ordenamiento + interpolada,Final (99 %),2460537,246304,3,total,20,545858500,545510560,504614200,589801000
+B. Desordenados,Uniforme,500000,Ordenamiento + interpolada,Inexistente,2500002,-1,4,ordenamiento,20,532566950,530324175,495708300,558201000
+B. Desordenados,Uniforme,500000,Ordenamiento + interpolada,Inexistente,2500002,-1,4,busqueda,20,23100,26130,16700,73000
+B. Desordenados,Uniforme,500000,Ordenamiento + interpolada,Inexistente,2500002,-1,4,total,20,532590800,530350305,495731400,558224500
+C. Ordenados,No uniforme (i^3),500000,Binaria,Inicio (1 %),125000000000,5000,19,busqueda,20,8550,8800,8400,11100
+C. Ordenados,No uniforme (i^3),500000,Binaria,Centro (50 %),15625000000000000,250000,18,busqueda,20,9400,10615,7200,17100
+C. Ordenados,No uniforme (i^3),500000,Binaria,Final (99 %),121286639926484999,494999,18,busqueda,20,14350,13610,7800,16100
+C. Ordenados,No uniforme (i^3),500000,Binaria,Inexistente,62499625000749999,-1,18,busqueda,20,15650,15120,11300,16900
+C. Ordenados,No uniforme (i^3),500000,Interpolada,Inicio (1 %),125000000000,5000,5001,busqueda,20,6027250,6242415,5475300,9459100
+C. Ordenados,No uniforme (i^3),500000,Interpolada,Centro (50 %),15625000000000000,250000,25,busqueda,20,61050,62120,52900,72900
+C. Ordenados,No uniforme (i^3),500000,Interpolada,Final (99 %),121286639926484999,494999,5,busqueda,20,12850,13370,10600,18200
+C. Ordenados,No uniforme (i^3),500000,Interpolada,Inexistente,62499625000749999,-1,10,busqueda,20,26150,36805,14300,146000
+A. Ordenados,Uniforme,1000000,Secuencial,Inicio (1 %),100493,10000,10001,busqueda,20,2966350,3136910,2238300,4285600
+A. Ordenados,Uniforme,1000000,Secuencial,Centro (50 %),4998225,500000,500001,busqueda,20,151838000,151158265,133994000,166974600
+A. Ordenados,Uniforme,1000000,Secuencial,Final (99 %),9900845,989999,990000,busqueda,20,334110150,330404225,282009300,374002700
+A. Ordenados,Uniforme,1000000,Secuencial,Inexistente,4999995,-1,1000000,busqueda,20,312897400,312328960,275510700,356411900
+A. Ordenados,Uniforme,1000000,Binaria,Inicio (1 %),100493,10000,17,busqueda,20,12550,12975,11700,19500
+A. Ordenados,Uniforme,1000000,Binaria,Centro (50 %),4998225,500000,19,busqueda,20,7300,8420,6700,16300
+A. Ordenados,Uniforme,1000000,Binaria,Final (99 %),9900845,989999,18,busqueda,20,6850,7700,6600,13300
+A. Ordenados,Uniforme,1000000,Binaria,Inexistente,4999995,-1,20,busqueda,20,13650,13675,10800,15500
+A. Ordenados,Uniforme,1000000,Interpolada,Inicio (1 %),100493,10000,3,busqueda,20,3550,4045,3300,8800
+A. Ordenados,Uniforme,1000000,Interpolada,Centro (50 %),4998225,500000,5,busqueda,20,9700,10215,8300,19300
+A. Ordenados,Uniforme,1000000,Interpolada,Final (99 %),9900845,989999,7,busqueda,20,6800,7660,6600,15800
+A. Ordenados,Uniforme,1000000,Interpolada,Inexistente,4999995,-1,3,busqueda,20,5600,5325,3500,7700
+B. Desordenados,Uniforme,1000000,Secuencial,Inicio (1 %),804388,10000,10001,busqueda,20,3388150,3367725,1300200,6498800
+B. Desordenados,Uniforme,1000000,Secuencial,Centro (50 %),4485553,500000,500001,busqueda,20,176564650,176793900,151898500,211097800
+B. Desordenados,Uniforme,1000000,Secuencial,Final (99 %),7535112,989999,990000,busqueda,20,340006200,342251365,316941000,377406200
+B. Desordenados,Uniforme,1000000,Secuencial,Inexistente,4999995,-1,1000000,busqueda,20,354144750,356357520,321442100,384891900
+B. Desordenados,Uniforme,1000000,Ordenamiento + binaria,Inicio (1 %),804388,80613,20,ordenamiento,20,1238304750,1242685775,1178529900,1382339800
+B. Desordenados,Uniforme,1000000,Ordenamiento + binaria,Inicio (1 %),804388,80613,20,busqueda,20,31000,33265,25200,51800
+B. Desordenados,Uniforme,1000000,Ordenamiento + binaria,Inicio (1 %),804388,80613,20,total,20,1238340800,1242719040,1178557600,1382369300
+B. Desordenados,Uniforme,1000000,Ordenamiento + binaria,Centro (50 %),4485553,448929,18,ordenamiento,20,1256429200,1272252555,1206278600,1393505400
+B. Desordenados,Uniforme,1000000,Ordenamiento + binaria,Centro (50 %),4485553,448929,18,busqueda,20,27900,29275,24800,43600
+B. Desordenados,Uniforme,1000000,Ordenamiento + binaria,Centro (50 %),4485553,448929,18,total,20,1256456600,1272281830,1206304100,1393531800
+B. Desordenados,Uniforme,1000000,Ordenamiento + binaria,Final (99 %),7535112,754073,20,ordenamiento,20,1250541050,1259425155,1167834100,1511239600
+B. Desordenados,Uniforme,1000000,Ordenamiento + binaria,Final (99 %),7535112,754073,20,busqueda,20,27400,28370,15800,42100
+B. Desordenados,Uniforme,1000000,Ordenamiento + binaria,Final (99 %),7535112,754073,20,total,20,1250567200,1259453525,1167868900,1511270500
+B. Desordenados,Uniforme,1000000,Ordenamiento + binaria,Inexistente,4999995,-1,20,ordenamiento,20,1260701950,1287837415,1201843800,1510943400
+B. Desordenados,Uniforme,1000000,Ordenamiento + binaria,Inexistente,4999995,-1,20,busqueda,20,30350,30470,25300,35800
+B. Desordenados,Uniforme,1000000,Ordenamiento + binaria,Inexistente,4999995,-1,20,total,20,1260730250,1287867885,1201879500,1510973800
+B. Desordenados,Uniforme,1000000,Ordenamiento + interpolada,Inicio (1 %),804388,80613,4,ordenamiento,20,1229027800,1246476700,1197443100,1376323400
+B. Desordenados,Uniforme,1000000,Ordenamiento + interpolada,Inicio (1 %),804388,80613,4,busqueda,20,28200,28470,19900,38600
+B. Desordenados,Uniforme,1000000,Ordenamiento + interpolada,Inicio (1 %),804388,80613,4,total,20,1229056900,1246505170,1197466400,1376361300
+B. Desordenados,Uniforme,1000000,Ordenamiento + interpolada,Centro (50 %),4485553,448929,6,ordenamiento,20,1179318300,906197330,378825300,1283604100
+B. Desordenados,Uniforme,1000000,Ordenamiento + interpolada,Centro (50 %),4485553,448929,6,busqueda,20,26250,25655,9500,77100
+B. Desordenados,Uniforme,1000000,Ordenamiento + interpolada,Centro (50 %),4485553,448929,6,total,20,1179345350,906222985,378841000,1283631500
+B. Desordenados,Uniforme,1000000,Ordenamiento + interpolada,Final (99 %),7535112,754073,5,ordenamiento,20,1206087300,961073120,337779800,1383883600
+B. Desordenados,Uniforme,1000000,Ordenamiento + interpolada,Final (99 %),7535112,754073,5,busqueda,20,23700,24205,8800,73900
+B. Desordenados,Uniforme,1000000,Ordenamiento + interpolada,Final (99 %),7535112,754073,5,total,20,1206114200,961097325,337789500,1383896300
+B. Desordenados,Uniforme,1000000,Ordenamiento + interpolada,Inexistente,4999995,-1,3,ordenamiento,20,1253045700,1251113925,1180541800,1393566400
+B. Desordenados,Uniforme,1000000,Ordenamiento + interpolada,Inexistente,4999995,-1,3,busqueda,20,24400,27040,17700,45900
+B. Desordenados,Uniforme,1000000,Ordenamiento + interpolada,Inexistente,4999995,-1,3,total,20,1253070900,1251140965,1180559500,1393597600
+C. Ordenados,No uniforme (i^3),1000000,Binaria,Inicio (1 %),1000000000000,10000,17,busqueda,20,7400,7655,7000,10500
+C. Ordenados,No uniforme (i^3),1000000,Binaria,Centro (50 %),125000000000000000,500000,19,busqueda,20,16000,16365,15400,17900
+C. Ordenados,No uniforme (i^3),1000000,Binaria,Final (99 %),970296059702969999,989999,18,busqueda,20,7850,6940,2400,14300
+C. Ordenados,No uniforme (i^3),1000000,Binaria,Inexistente,499998500001499999,-1,19,busqueda,20,19000,19030,18200,20700
+C. Ordenados,No uniforme (i^3),1000000,Interpolada,Inicio (1 %),1000000000000,10000,10000,busqueda,20,11359650,12398765,10937400,21351800
+C. Ordenados,No uniforme (i^3),1000000,Interpolada,Centro (50 %),125000000000000000,500000,26,busqueda,20,36050,47945,35000,135000
+C. Ordenados,No uniforme (i^3),1000000,Interpolada,Final (99 %),970296059702969999,989999,5,busqueda,20,13850,21765,10600,94200
+C. Ordenados,No uniforme (i^3),1000000,Interpolada,Inexistente,499998500001499999,-1,10,busqueda,20,26350,28350,14400,108800

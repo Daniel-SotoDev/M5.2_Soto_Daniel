@@ -1,0 +1,126 @@
+Python 3.14.0
+
+1. Construccion del arbol
+-------------------------
+  [Correcto] arbol nuevo vacio
+      esperado: True
+      obtenido: True
+  [Correcto] altura de arbol vacio
+      esperado: -1
+      obtenido: -1
+  [Correcto] minimo de arbol vacio
+      esperado: None
+      obtenido: None
+  Orden de insercion: [50, 30, 70, 20, 40, 60, 80, 35, 45, 65]
+  Nivel 0: [50]
+  Nivel 1: [30, 70]
+  Nivel 2: [20, 40, 60, 80]
+  Nivel 3: [35, 45, 65]
+  [Correcto] cantidad de nodos
+      esperado: 10
+      obtenido: 10
+  [Correcto] arbol con datos no vacio
+      esperado: False
+      obtenido: False
+  [Correcto] insertar duplicado 40 se rechaza
+      esperado: False
+      obtenido: False
+  [Correcto] tamano sin cambios tras duplicado
+      esperado: 10
+      obtenido: 10
+
+2. Recorridos
+-------------
+  Preorden   : [50, 30, 20, 40, 35, 45, 70, 60, 65, 80]
+  Inorden    : [20, 30, 35, 40, 45, 50, 60, 65, 70, 80]
+  Postorden  : [20, 35, 45, 40, 30, 65, 60, 80, 70, 50]
+  Por niveles: [50, 30, 70, 20, 40, 60, 80, 35, 45, 65]
+  [Correcto] inorden en orden ascendente
+      esperado: [20, 30, 35, 40, 45, 50, 60, 65, 70, 80]
+      obtenido: [20, 30, 35, 40, 45, 50, 60, 65, 70, 80]
+  [Correcto] inorden iterativo igual al recursivo
+      esperado: [20, 30, 35, 40, 45, 50, 60, 65, 70, 80]
+      obtenido: [20, 30, 35, 40, 45, 50, 60, 65, 70, 80]
+  [Correcto] preorden inicia con la raiz
+      esperado: 50
+      obtenido: 50
+  [Correcto] postorden termina con la raiz
+      esperado: 50
+      obtenido: 50
+
+3. Consultas
+------------
+  [Correcto] minimo
+      esperado: 20
+      obtenido: 20
+  [Correcto] maximo
+      esperado: 80
+      obtenido: 80
+  [Correcto] altura (aristas)
+      esperado: 3
+      obtenido: 3
+  buscar(50) -> True; ruta [50]; comparaciones con nodos: 1
+  buscar(45) -> True; ruta [50, 30, 40, 45]; comparaciones con nodos: 4
+  buscar(55) -> False; ruta [50, 70, 60]; comparaciones con nodos: 3
+  [Correcto] buscar 45 (existe)
+      esperado: True
+      obtenido: True
+  [Correcto] buscar 55 (no existe)
+      esperado: False
+      obtenido: False
+
+4. Eliminacion
+--------------
+  [Correcto] eliminar 30 (dos hijos)
+      esperado: True
+      obtenido: True
+  Arbol despues de eliminar 30:
+  Nivel 0: [50]
+  Nivel 1: [35, 70]
+  Nivel 2: [20, 40, 60, 80]
+  Nivel 3: [45, 65]
+  Inorden: [20, 35, 40, 45, 50, 60, 65, 70, 80]
+  [Correcto] 35 (sucesor) ocupa el lugar de 30
+      esperado: [50, 35, 70]
+      obtenido: [50, 35, 70]
+  [Correcto] eliminar 20 (hoja)
+      esperado: True
+      obtenido: True
+  [Correcto] eliminar 60 (un hijo)
+      esperado: True
+      obtenido: True
+  [Correcto] 65 sube como hijo izquierdo de 70
+      esperado: 65
+      obtenido: 65
+  [Correcto] eliminar 99 (no existe)
+      esperado: False
+      obtenido: False
+  Arbol final:
+  Nivel 0: [50]
+  Nivel 1: [35, 70]
+  Nivel 2: [40, 65, 80]
+  Nivel 3: [45]
+  Preorden   : [50, 35, 40, 45, 70, 65, 80]
+  Inorden    : [35, 40, 45, 50, 65, 70, 80]
+  Postorden  : [45, 40, 35, 65, 80, 70, 50]
+  Por niveles: [50, 35, 70, 40, 65, 80, 45]
+  [Correcto] inorden sigue ordenado
+      esperado: [35, 40, 45, 50, 65, 70, 80]
+      obtenido: [35, 40, 45, 50, 65, 70, 80]
+  [Correcto] nodos restantes
+      esperado: 7
+      obtenido: 7
+  [Correcto] altura final (rama 50-35-40-45)
+      esperado: 3
+      obtenido: 3
+
+5. Eliminar la raiz hasta vaciar el arbol
+-----------------------------------------
+  [Correcto] arbol vacio tras eliminar todo
+      esperado: True
+      obtenido: True
+  [Correcto] tamano final
+      esperado: 0
+      obtenido: 0
+
+Pruebas correctas: 27 de 27

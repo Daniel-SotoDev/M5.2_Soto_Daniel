@@ -1,0 +1,265 @@
+==============================================================================
+ENTORNO DE EXPERIMENTACION
+==============================================================================
+Fecha y hora:        2026-10-23 21:35:41
+Sistema operativo:   Windows 11 (version 10.0.26200)
+Plataforma:          Windows-11-10.0.26200-SP0
+Arquitectura:        AMD64 (64bit)
+Procesador:          11th Gen Intel(R) Core(TM) i5-1145G7 @ 2.60GHz
+Nucleos logicos:     8
+Memoria RAM:         15.4 GB
+Python:              3.14.0 (CPython)
+Reloj perf_counter:  resolucion 1e-07 s
+Semilla aleatoria:   42
+
+PRUEBAS DE CORRECCION
+  10 casos limite x 3 algoritmos: todos correctos
+
+==============================================================================
+n = 1,000 elementos | repeticiones por prueba = 50
+==============================================================================
+
+Escenario A. Ordenados - distribucion Uniforme
+  Algoritmo   Caso            Posicion  Sondeos      Mediana     Promedio       Minimo
+  Secuencial  Inicio (1 %)          10       11      2.40 us      2.51 us      1.80 us
+  Secuencial  Centro (50 %)        500      501     58.30 us     52.36 us     31.90 us
+  Secuencial  Final (99 %)         989      990     67.90 us     68.45 us     66.60 us
+  Secuencial  Inexistente           -1     1000     68.20 us     70.88 us     67.70 us
+  Binaria     Inicio (1 %)          10        8      3.80 us      3.77 us      3.00 us
+  Binaria     Centro (50 %)        500        9      5.00 us      4.53 us      2.50 us
+  Binaria     Final (99 %)         989       10      5.45 us      4.81 us      2.80 us
+  Binaria     Inexistente           -1       10      3.00 us      3.32 us      2.80 us
+  Interpolada Inicio (1 %)          10        3      2.10 us      2.36 us      1.90 us
+  Interpolada Centro (50 %)        500        2      1.50 us      1.81 us      1.40 us
+  Interpolada Final (99 %)         989        2      2.75 us      2.62 us      1.50 us
+  Interpolada Inexistente           -1        2      2.60 us      2.71 us      2.20 us
+
+Escenario B. Desordenados - distribucion Uniforme
+  Algoritmo   Caso            Posicion  Sondeos      Mediana     Promedio       Minimo
+  Secuencial  Inicio (1 %)          10       11      2.30 us      2.31 us      1.20 us
+  Secuencial  Centro (50 %)        500      501     36.50 us     47.97 us     35.80 us
+  Secuencial  Final (99 %)         989      990     82.60 us    101.88 us     80.60 us
+  Secuencial  Inexistente           -1     1000     85.70 us     88.54 us     84.30 us
+  Binaria e Interpolada: NO aplicables directamente (requieren datos ordenados).
+
+  Ordenamiento + busqueda (sorted() sobre una copia y despues la busqueda)
+  Metodo                      Caso             Ordenamiento    Busqueda       Total
+  Ordenamiento + binaria      Inicio (1 %)        195.30 us     3.95 us   200.75 us
+  Ordenamiento + binaria      Centro (50 %)       185.25 us     3.35 us   189.60 us
+  Ordenamiento + binaria      Final (99 %)        245.05 us     7.35 us   252.55 us
+  Ordenamiento + binaria      Inexistente         184.50 us     3.90 us   188.25 us
+  Ordenamiento + interpolada  Inicio (1 %)        273.80 us     6.80 us   280.05 us
+  Ordenamiento + interpolada  Centro (50 %)       198.55 us     4.15 us   202.85 us
+  Ordenamiento + interpolada  Final (99 %)        200.95 us     3.95 us   205.10 us
+  Ordenamiento + interpolada  Inexistente         267.50 us     5.20 us   272.85 us
+
+Escenario C. Ordenados - distribucion No uniforme (i^3)
+  Algoritmo   Caso            Posicion  Sondeos      Mediana     Promedio       Minimo
+  Binaria     Inicio (1 %)          10        8      4.00 us      3.94 us      3.00 us
+  Binaria     Centro (50 %)        500        9      5.40 us      5.34 us      3.50 us
+  Binaria     Final (99 %)         989       10      6.00 us      6.05 us      3.80 us
+  Binaria     Inexistente           -1       10      6.30 us      6.28 us      4.30 us
+  Interpolada Inicio (1 %)          10       11     12.20 us     12.50 us     10.20 us
+  Interpolada Centro (50 %)        500       14     20.65 us     20.59 us     18.20 us
+  Interpolada Final (99 %)         989        3      4.80 us      4.76 us      3.80 us
+  Interpolada Inexistente           -1        5      7.80 us      7.66 us      6.10 us
+
+==============================================================================
+n = 10,000 elementos | repeticiones por prueba = 50
+==============================================================================
+
+Escenario A. Ordenados - distribucion Uniforme
+  Algoritmo   Caso            Posicion  Sondeos      Mediana     Promedio       Minimo
+  Secuencial  Inicio (1 %)         100      101      4.20 us      4.26 us      4.10 us
+  Secuencial  Centro (50 %)       5000     5001    286.80 us    370.36 us    239.10 us
+  Secuencial  Final (99 %)        9899     9900    551.10 us    658.03 us    413.80 us
+  Secuencial  Inexistente           -1    10000    747.20 us    844.62 us    682.10 us
+  Binaria     Inicio (1 %)         100       14      3.60 us      3.63 us      3.30 us
+  Binaria     Centro (50 %)       5000       13      3.45 us      3.51 us      3.30 us
+  Binaria     Final (99 %)        9899       13      6.15 us      6.27 us      5.20 us
+  Binaria     Inexistente           -1       13      6.70 us     10.26 us      5.60 us
+  Interpolada Inicio (1 %)         100        3      3.25 us      3.37 us      2.70 us
+  Interpolada Centro (50 %)       5000        4      5.25 us      5.34 us      4.00 us
+  Interpolada Final (99 %)        9899        3      4.00 us      3.68 us      2.00 us
+  Interpolada Inexistente           -1        4      3.10 us      3.52 us      2.80 us
+
+Escenario B. Desordenados - distribucion Uniforme
+  Algoritmo   Caso            Posicion  Sondeos      Mediana     Promedio       Minimo
+  Secuencial  Inicio (1 %)         100      101     11.25 us     11.23 us     10.20 us
+  Secuencial  Centro (50 %)       5000     5001    453.50 us    553.26 us    412.70 us
+  Secuencial  Final (99 %)        9899     9900      1.30 ms      1.32 ms    884.40 us
+  Secuencial  Inexistente           -1    10000    913.80 us      1.05 ms    826.40 us
+  Binaria e Interpolada: NO aplicables directamente (requieren datos ordenados).
+
+  Ordenamiento + busqueda (sorted() sobre una copia y despues la busqueda)
+  Metodo                      Caso             Ordenamiento    Busqueda       Total
+  Ordenamiento + binaria      Inicio (1 %)          3.17 ms     7.55 us     3.18 ms
+  Ordenamiento + binaria      Centro (50 %)         1.24 ms     2.45 us     1.25 ms
+  Ordenamiento + binaria      Final (99 %)          2.99 ms     6.15 us     2.99 ms
+  Ordenamiento + binaria      Inexistente           1.90 ms     6.80 us     1.91 ms
+  Ordenamiento + interpolada  Inicio (1 %)          1.72 ms     5.35 us     1.72 ms
+  Ordenamiento + interpolada  Centro (50 %)         2.08 ms     3.95 us     2.08 ms
+  Ordenamiento + interpolada  Final (99 %)          2.99 ms     4.95 us     2.99 ms
+  Ordenamiento + interpolada  Inexistente           3.02 ms     5.20 us     3.03 ms
+
+Escenario C. Ordenados - distribucion No uniforme (i^3)
+  Algoritmo   Caso            Posicion  Sondeos      Mediana     Promedio       Minimo
+  Binaria     Inicio (1 %)         100       14      3.70 us      3.80 us      3.50 us
+  Binaria     Centro (50 %)       5000       13      7.35 us      6.28 us      3.80 us
+  Binaria     Final (99 %)        9899       13      7.15 us      6.39 us      3.80 us
+  Binaria     Inexistente           -1       14      4.50 us      6.41 us      4.20 us
+  Interpolada Inicio (1 %)         100      101     64.35 us     76.57 us     60.30 us
+  Interpolada Centro (50 %)       5000       18     17.20 us     21.48 us     16.90 us
+  Interpolada Final (99 %)        9899        4      8.30 us      8.98 us      4.80 us
+  Interpolada Inexistente           -1        8      8.70 us      8.77 us      8.40 us
+
+==============================================================================
+n = 100,000 elementos | repeticiones por prueba = 30
+==============================================================================
+
+Escenario A. Ordenados - distribucion Uniforme
+  Algoritmo   Caso            Posicion  Sondeos      Mediana     Promedio       Minimo
+  Secuencial  Inicio (1 %)        1000     1001     48.95 us     44.21 us     29.60 us
+  Secuencial  Centro (50 %)      50000    50001      2.77 ms      2.84 ms      2.12 ms
+  Secuencial  Final (99 %)       98999    99000      8.61 ms      7.94 ms      4.43 ms
+  Secuencial  Inexistente           -1   100000      4.75 ms      5.60 ms      4.36 ms
+  Binaria     Inicio (1 %)        1000       16      3.00 us     11.55 us      2.00 us
+  Binaria     Centro (50 %)      50000       16      3.15 us      3.93 us      1.90 us
+  Binaria     Final (99 %)       98999       17      2.20 us      2.76 us      2.10 us
+  Binaria     Inexistente           -1       17      3.90 us      3.70 us      2.20 us
+  Interpolada Inicio (1 %)        1000        4      2.65 us      2.85 us      1.30 us
+  Interpolada Centro (50 %)      50000        2      1.75 us      1.75 us      1.40 us
+  Interpolada Final (99 %)       98999        3      1.10 us      1.09 us      1.00 us
+  Interpolada Inexistente           -1        6      3.70 us      7.61 us      2.80 us
+
+Escenario B. Desordenados - distribucion Uniforme
+  Algoritmo   Caso            Posicion  Sondeos      Mediana     Promedio       Minimo
+  Secuencial  Inicio (1 %)        1000     1001     72.55 us     72.15 us     57.20 us
+  Secuencial  Centro (50 %)      50000    50001      6.29 ms      7.41 ms      5.42 ms
+  Secuencial  Final (99 %)       98999    99000     15.63 ms     18.48 ms     11.32 ms
+  Secuencial  Inexistente           -1   100000     18.14 ms     17.61 ms     13.30 ms
+  Binaria e Interpolada: NO aplicables directamente (requieren datos ordenados).
+
+  Ordenamiento + busqueda (sorted() sobre una copia y despues la busqueda)
+  Metodo                      Caso             Ordenamiento    Busqueda       Total
+  Ordenamiento + binaria      Inicio (1 %)         44.59 ms    12.95 us    44.60 ms
+  Ordenamiento + binaria      Centro (50 %)        48.01 ms    14.50 us    48.04 ms
+  Ordenamiento + binaria      Final (99 %)         55.41 ms    18.55 us    55.44 ms
+  Ordenamiento + binaria      Inexistente          51.99 ms    16.60 us    52.01 ms
+  Ordenamiento + interpolada  Inicio (1 %)         39.70 ms    11.30 us    39.71 ms
+  Ordenamiento + interpolada  Centro (50 %)        40.23 ms    10.85 us    40.24 ms
+  Ordenamiento + interpolada  Final (99 %)         36.20 ms    10.80 us    36.22 ms
+  Ordenamiento + interpolada  Inexistente          44.01 ms    13.80 us    44.03 ms
+
+Escenario C. Ordenados - distribucion No uniforme (i^3)
+  Algoritmo   Caso            Posicion  Sondeos      Mediana     Promedio       Minimo
+  Binaria     Inicio (1 %)        1000       16      3.60 us      3.63 us      3.20 us
+  Binaria     Centro (50 %)      50000       16      3.20 us      3.23 us      3.00 us
+  Binaria     Final (99 %)       98999       17      3.70 us      3.76 us      3.60 us
+  Binaria     Inexistente           -1       17      3.60 us      3.63 us      3.40 us
+  Interpolada Inicio (1 %)        1000     1001    407.40 us    513.11 us    289.50 us
+  Interpolada Centro (50 %)      50000       22     23.60 us     22.49 us     14.50 us
+  Interpolada Final (99 %)       98999        4      2.80 us      3.50 us      2.60 us
+  Interpolada Inexistente           -1        9      6.25 us      7.42 us      6.00 us
+
+==============================================================================
+n = 500,000 elementos | repeticiones por prueba = 20
+==============================================================================
+
+Escenario A. Ordenados - distribucion Uniforme
+  Algoritmo   Caso            Posicion  Sondeos      Mediana     Promedio       Minimo
+  Secuencial  Inicio (1 %)        5000     5001    170.00 us    181.06 us    166.80 us
+  Secuencial  Centro (50 %)     250000   250001     35.25 ms     35.93 ms     28.45 ms
+  Secuencial  Final (99 %)      494999   495000     80.05 ms     87.12 ms     66.00 ms
+  Secuencial  Inexistente           -1   500000     78.62 ms     82.55 ms     57.35 ms
+  Binaria     Inicio (1 %)        5000       19      2.90 us      2.92 us      2.80 us
+  Binaria     Centro (50 %)     250000       18      2.90 us      3.10 us      2.30 us
+  Binaria     Final (99 %)      494999       18      4.25 us      3.94 us      2.10 us
+  Binaria     Inexistente           -1       19      4.20 us      6.57 us      3.90 us
+  Interpolada Inicio (1 %)        5000        4      2.45 us      2.58 us      1.20 us
+  Interpolada Centro (50 %)     250000        7      2.50 us      2.62 us      2.30 us
+  Interpolada Final (99 %)      494999        3      2.35 us      2.58 us      1.70 us
+  Interpolada Inexistente           -1        4      3.50 us      3.40 us      2.90 us
+
+Escenario B. Desordenados - distribucion Uniforme
+  Algoritmo   Caso            Posicion  Sondeos      Mediana     Promedio       Minimo
+  Secuencial  Inicio (1 %)        5000     5001    212.60 us    242.84 us    191.10 us
+  Secuencial  Centro (50 %)     250000   250001     40.17 ms     41.29 ms     29.46 ms
+  Secuencial  Final (99 %)      494999   495000     73.93 ms     79.36 ms     64.86 ms
+  Secuencial  Inexistente           -1   500000    167.14 ms    170.71 ms    153.94 ms
+  Binaria e Interpolada: NO aplicables directamente (requieren datos ordenados).
+
+  Ordenamiento + busqueda (sorted() sobre una copia y despues la busqueda)
+  Metodo                      Caso             Ordenamiento    Busqueda       Total
+  Ordenamiento + binaria      Inicio (1 %)        537.97 ms    26.25 us   537.99 ms
+  Ordenamiento + binaria      Centro (50 %)       541.46 ms    26.85 us   541.49 ms
+  Ordenamiento + binaria      Final (99 %)        289.11 ms    18.45 us   289.15 ms
+  Ordenamiento + binaria      Inexistente         291.10 ms    16.80 us   291.11 ms
+  Ordenamiento + interpolada  Inicio (1 %)        310.97 ms    15.15 us   310.98 ms
+  Ordenamiento + interpolada  Centro (50 %)       380.67 ms    16.10 us   380.69 ms
+  Ordenamiento + interpolada  Final (99 %)        545.84 ms    21.40 us   545.86 ms
+  Ordenamiento + interpolada  Inexistente         532.57 ms    23.10 us   532.59 ms
+
+Escenario C. Ordenados - distribucion No uniforme (i^3)
+  Algoritmo   Caso            Posicion  Sondeos      Mediana     Promedio       Minimo
+  Binaria     Inicio (1 %)        5000       19      8.55 us      8.80 us      8.40 us
+  Binaria     Centro (50 %)     250000       18      9.40 us     10.62 us      7.20 us
+  Binaria     Final (99 %)      494999       18     14.35 us     13.61 us      7.80 us
+  Binaria     Inexistente           -1       18     15.65 us     15.12 us     11.30 us
+  Interpolada Inicio (1 %)        5000     5001      6.03 ms      6.24 ms      5.48 ms
+  Interpolada Centro (50 %)     250000       25     61.05 us     62.12 us     52.90 us
+  Interpolada Final (99 %)      494999        5     12.85 us     13.37 us     10.60 us
+  Interpolada Inexistente           -1       10     26.15 us     36.80 us     14.30 us
+
+==============================================================================
+n = 1,000,000 elementos | repeticiones por prueba = 20
+==============================================================================
+
+Escenario A. Ordenados - distribucion Uniforme
+  Algoritmo   Caso            Posicion  Sondeos      Mediana     Promedio       Minimo
+  Secuencial  Inicio (1 %)       10000    10001      2.97 ms      3.14 ms      2.24 ms
+  Secuencial  Centro (50 %)     500000   500001    151.84 ms    151.16 ms    133.99 ms
+  Secuencial  Final (99 %)      989999   990000    334.11 ms    330.40 ms    282.01 ms
+  Secuencial  Inexistente           -1  1000000    312.90 ms    312.33 ms    275.51 ms
+  Binaria     Inicio (1 %)       10000       17     12.55 us     12.97 us     11.70 us
+  Binaria     Centro (50 %)     500000       19      7.30 us      8.42 us      6.70 us
+  Binaria     Final (99 %)      989999       18      6.85 us      7.70 us      6.60 us
+  Binaria     Inexistente           -1       20     13.65 us     13.68 us     10.80 us
+  Interpolada Inicio (1 %)       10000        3      3.55 us      4.04 us      3.30 us
+  Interpolada Centro (50 %)     500000        5      9.70 us     10.21 us      8.30 us
+  Interpolada Final (99 %)      989999        7      6.80 us      7.66 us      6.60 us
+  Interpolada Inexistente           -1        3      5.60 us      5.33 us      3.50 us
+
+Escenario B. Desordenados - distribucion Uniforme
+  Algoritmo   Caso            Posicion  Sondeos      Mediana     Promedio       Minimo
+  Secuencial  Inicio (1 %)       10000    10001      3.39 ms      3.37 ms      1.30 ms
+  Secuencial  Centro (50 %)     500000   500001    176.56 ms    176.79 ms    151.90 ms
+  Secuencial  Final (99 %)      989999   990000    340.01 ms    342.25 ms    316.94 ms
+  Secuencial  Inexistente           -1  1000000    354.14 ms    356.36 ms    321.44 ms
+  Binaria e Interpolada: NO aplicables directamente (requieren datos ordenados).
+
+  Ordenamiento + busqueda (sorted() sobre una copia y despues la busqueda)
+  Metodo                      Caso             Ordenamiento    Busqueda       Total
+  Ordenamiento + binaria      Inicio (1 %)       1238.30 ms    31.00 us  1238.34 ms
+  Ordenamiento + binaria      Centro (50 %)      1256.43 ms    27.90 us  1256.46 ms
+  Ordenamiento + binaria      Final (99 %)       1250.54 ms    27.40 us  1250.57 ms
+  Ordenamiento + binaria      Inexistente        1260.70 ms    30.35 us  1260.73 ms
+  Ordenamiento + interpolada  Inicio (1 %)       1229.03 ms    28.20 us  1229.06 ms
+  Ordenamiento + interpolada  Centro (50 %)      1179.32 ms    26.25 us  1179.35 ms
+  Ordenamiento + interpolada  Final (99 %)       1206.09 ms    23.70 us  1206.11 ms
+  Ordenamiento + interpolada  Inexistente        1253.05 ms    24.40 us  1253.07 ms
+
+Escenario C. Ordenados - distribucion No uniforme (i^3)
+  Algoritmo   Caso            Posicion  Sondeos      Mediana     Promedio       Minimo
+  Binaria     Inicio (1 %)       10000       17      7.40 us      7.66 us      7.00 us
+  Binaria     Centro (50 %)     500000       19     16.00 us     16.36 us     15.40 us
+  Binaria     Final (99 %)      989999       18      7.85 us      6.94 us      2.40 us
+  Binaria     Inexistente           -1       19     19.00 us     19.03 us     18.20 us
+  Interpolada Inicio (1 %)       10000    10000     11.36 ms     12.40 ms     10.94 ms
+  Interpolada Centro (50 %)     500000       26     36.05 us     47.95 us     35.00 us
+  Interpolada Final (99 %)      989999        5     13.85 us     21.77 us     10.60 us
+  Interpolada Inexistente           -1       10     26.35 us     28.35 us     14.40 us
+
+Pruebas realizadas (combinaciones medidas): 160
+Tiempo total del experimento: 352.3 s
+Resultados guardados en: resultados_busquedas.csv

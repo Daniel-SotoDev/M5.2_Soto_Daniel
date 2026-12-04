@@ -1,0 +1,24 @@
+Python 3.11.9 | AMD64
+Semilla: 42 | E objetivo = 3V | pesos enteros en [1, 100]
+
+V =     10, E =     30, repeticiones = 200
+   BFS       mediana    3.10 us | promedio    3.22 us | ns/(V+E)   77.50
+   DFS       mediana    5.60 us | promedio    5.68 us | ns/(V+E)  140.00
+   Dijkstra  mediana    9.30 us | promedio   10.37 us | ns/(V+E)  232.50
+
+V =    100, E =    300, repeticiones = 200
+   BFS       mediana   27.70 us | promedio   28.35 us | ns/(V+E)   69.25
+   DFS       mediana   56.70 us | promedio   57.31 us | ns/(V+E)  141.75
+   Dijkstra  mediana  106.70 us | promedio  108.14 us | ns/(V+E)  266.75
+
+V =   1000, E =   3000, repeticiones = 50
+   BFS       mediana  311.40 us | promedio  318.51 us | ns/(V+E)   77.85
+   DFS       mediana  599.45 us | promedio  609.63 us | ns/(V+E)  149.86
+   Dijkstra  mediana    1.32 ms | promedio    1.33 ms | ns/(V+E)  329.45
+
+V =  10000, E =  30000, repeticiones = 15
+   BFS       mediana    4.25 ms | promedio    4.49 ms | ns/(V+E)  106.32
+   DFS       mediana    7.29 ms | promedio    7.40 ms | ns/(V+E)  182.33
+   Dijkstra  mediana   18.24 ms | promedio   18.53 ms | ns/(V+E)  456.00
+
+Resultados guardados en resultados_rendimiento.csv

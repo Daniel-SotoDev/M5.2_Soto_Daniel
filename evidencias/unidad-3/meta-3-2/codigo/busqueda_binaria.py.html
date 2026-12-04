@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>busqueda_binaria.py | Portafolio EDA - Daniel De Jesus Soto Lopez</title>
+<meta name="description" content="Código fuente busqueda_binaria.py">
+<link rel="stylesheet" href="../../../../assets/css/styles.css">
+<link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="marca" href="../../../../index.html">
+      <span class="marca-sello">EDA</span>
+      <span class="marca-texto">Portafolio digital<small>Daniel De Jesus Soto Lopez</small></span>
+    </a>
+    <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">Menú</button>
+    <nav aria-label="Navegación principal">
+      <ul class="menu" id="menu-principal"><li><a href="../../../../index.html">Inicio</a></li><li><a href="../../../../index.html#unidades">Unidades</a></li><li><a href="../../../../evidencias.html">Evidencias</a></li><li><a href="../../../../reflexion.html">Reflexión</a></li><li><a href="../../../../referencias.html">Referencias</a></li></ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+<div class="contenedor">
+<p class="migas"><a href="../../../../index.html">Inicio</a> / <a href="../../../../unidad-3.html#meta-3-2">Meta 3.2</a> / busqueda_binaria.py</p>
+<section class="seccion">
+<h1 class="titulo-seccion">busqueda_binaria.py</h1>
+<p>Meta 3.2. Archivo fuente original, 44 líneas. GitHub Pages no ejecuta Python: para probarlo, descárgalo y ejecútalo localmente con <code>py busqueda_binaria.py</code> junto con los demás archivos de la misma carpeta.</p>
+<div class="botones"><a class="boton principal" href="busqueda_binaria.py" download>Descargar busqueda_binaria.py</a><a class="boton" href="../../../../unidad-3.html#meta-3-2">Volver a la actividad</a></div>
+<pre class="visor"><code><span class="ln">&quot;&quot;&quot;Busqueda binaria iterativa. Requiere lista ordenada.&quot;&quot;&quot;</span><span class="ln"> </span><span class="ln"> </span><span class="ln">def busqueda_binaria(datos, objetivo):</span><span class="ln">    &quot;&quot;&quot;Regresa el indice del objetivo o -1.&quot;&quot;&quot;</span><span class="ln">    bajo = 0                      # limite inferior</span><span class="ln">    alto = len(datos) - 1         # limite superior</span><span class="ln">    while bajo &lt;= alto:</span><span class="ln">        medio = (bajo + alto) // 2  # punto medio</span><span class="ln">        if datos[medio] == objetivo:</span><span class="ln">            return medio</span><span class="ln">        if datos[medio] &lt; objetivo:</span><span class="ln">            bajo = medio + 1      # mitad derecha</span><span class="ln">        else:</span><span class="ln">            alto = medio - 1      # mitad izquierda</span><span class="ln">    return -1</span><span class="ln"> </span><span class="ln"> </span><span class="ln">def busqueda_binaria_con_conteo(datos, objetivo):</span><span class="ln">    &quot;&quot;&quot;Igual a la anterior, regresa tambien los sondeos.&quot;&quot;&quot;</span><span class="ln">    bajo = 0</span><span class="ln">    alto = len(datos) - 1</span><span class="ln">    sondeos = 0</span><span class="ln">    while bajo &lt;= alto:</span><span class="ln">        medio = (bajo + alto) // 2</span><span class="ln">        sondeos += 1</span><span class="ln">        if datos[medio] == objetivo:</span><span class="ln">            return medio, sondeos</span><span class="ln">        if datos[medio] &lt; objetivo:</span><span class="ln">            bajo = medio + 1</span><span class="ln">        else:</span><span class="ln">            alto = medio - 1</span><span class="ln">    return -1, sondeos</span><span class="ln"> </span><span class="ln"> </span><span class="ln">if __name__ == &quot;__main__&quot;:</span><span class="ln">    lista = [3, 7, 12, 27, 34, 45, 68, 91]</span><span class="ln">    print(&quot;Lista (ordenada):&quot;, lista)</span><span class="ln">    for valor in (3, 34, 91, 50):</span><span class="ln">        indice, sondeos = busqueda_binaria_con_conteo(lista, valor)</span><span class="ln">        if indice == -1:</span><span class="ln">            print(f&quot;Buscar {valor}: no encontrado ({sondeos} sondeos)&quot;)</span><span class="ln">        else:</span><span class="ln">            print(f&quot;Buscar {valor}: indice {indice} ({sondeos} sondeos)&quot;)</span></code></pre>
+</section></div>
+</main>
+<footer class="pie">
+  <div class="contenedor">
+    <p>Universidad Autónoma de Baja California · Facultad de Ciencias de la Ingeniería y Tecnología<br>Licenciatura en Desarrollo de Software · Estructura de Datos y Algoritmos · Docente: Abigail Moreno Cabrera</p>
+    <p>Daniel De Jesus Soto Lopez · Portafolio digital, Meta 5.2 · 2026</p>
+  </div>
+</footer>
+<script src="../../../../assets/js/main.js"></script>
+</body>
+</html>

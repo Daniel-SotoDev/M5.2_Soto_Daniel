@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reflexión final | Portafolio EDA - Daniel De Jesus Soto Lopez</title>
+<meta name="description" content="Reflexión final sobre la optimización de los recursos computacionales.">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="marca" href="index.html">
+      <span class="marca-sello">EDA</span>
+      <span class="marca-texto">Portafolio digital<small>Daniel De Jesus Soto Lopez</small></span>
+    </a>
+    <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">Menú</button>
+    <nav aria-label="Navegación principal">
+      <ul class="menu" id="menu-principal"><li><a href="index.html">Inicio</a></li><li><a href="index.html#unidades">Unidades</a></li><li><a href="evidencias.html">Evidencias</a></li><li><a href="reflexion.html" aria-current="page">Reflexión</a></li><li><a href="referencias.html">Referencias</a></li></ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+<div class="contenedor"><section class="seccion">
+<p class="migas"><a href="index.html">Inicio</a> / Reflexión</p>
+<p class="expediente">REFLEXIÓN FINAL INTEGRADORA · Daniel De Jesus Soto Lopez</p>
+<h1 class="titulo-seccion">Reflexión final: la importancia de optimizar los recursos computacionales</h1>
+<div class="lectura"><p>Al comenzar la materia pensaba que un programa era eficiente si daba el resultado correcto en poco tiempo con los datos que yo usaba para probarlo. Después de las cinco unidades entiendo que esa impresión depende del tamaño y de la forma de los datos, y que optimizar los recursos de la computadora consiste en decidir, antes de escribir el código, cuánto tiempo y cuánta memoria vale la pena gastar en cada operación.</p>
+<p>La primera unidad me hizo ver que cada dato tiene un costo. Medir con <code>sys.getsizeof()</code> que un entero ocupaba 28 bytes, un flotante 24 y un complejo 32 parecía un detalle, pero ese costo se multiplica por cada registro que guarda un sistema. En el programa de solicitudes de soporte, el arreglo, la cola circular y la pila resolvían en tiempo constante las operaciones más frecuentes, mientras que la búsqueda por ID seguía siendo lineal. Ahí empecé a pensar en la estructura según la operación que más se repite.</p>
+<p>En la segunda unidad aprendí a separar dos ideas que antes confundía: la prueba de escritorio y el análisis de complejidad. La prueba muestra qué hace el algoritmo con datos concretos; la complejidad describe cómo crece su costo cuando aumenta la entrada. La búsqueda secuencial instrumentada lo dejó claro: con siete elementos hizo 1, 4 y 7 comparaciones en el mejor caso, el promedio y el peor, y esos números coincidieron con (n + 1)/2. Con 10,000 datos, la búsqueda binaria necesita a lo mucho 14.</p>
+<p>La tercera unidad me enseñó que la complejidad asintótica no cuenta toda la historia. Burbuja, selección e inserción son cuadráticos, pero con 2,000 datos ya ordenados burbuja tardó 0.21 ms y selección 167.94 ms, porque selección compara lo mismo sin importar el orden inicial. En las búsquedas, la interpolada fue la más rápida con valores uniformes y la más lenta con valores i³, donde llegó a miles de sondeos.</p>
+<p>En la cuarta unidad la forma de la estructura se volvió el factor principal. En el grafo de la red de distribución, la lista de adyacencia evitó reservar espacio para conexiones inexistentes, y los recorridos BFS y DFS costaron O(V + E) porque visitan cada vértice y cada arista una vez. En el árbol binario de búsqueda, el mismo código necesitó 14 comparaciones para el nodo más profundo de un árbol equilibrado de 10,000 nodos y 10,000 en uno degenerado, y fue unas 433 veces más lento solo por el orden de inserción. Con Huffman entendí que comprimir mejor no significa tardar menos: los tres escenarios tienen la misma complejidad, pero con datos uniformes el archivo incluso creció por la tabla que hay que guardar.</p>
+<p>La quinta unidad reunió estas ideas en la tabla hash. Con una buena distribución, encontrar un producto entre 10,000 requirió poco más de una comparación; con el mismo factor de carga, pero con todas las claves en una cubeta, la tabla se comportó como una lista. El rehashing duplicó aproximadamente el tiempo de construcción y más de la mitad de las cubetas quedaron vacías, lo que mostró que ganar tiempo casi siempre cuesta memoria.</p>
+<p>Las pruebas fueron tan importantes como el diseño. Las pruebas automáticas confirmaron en cada meta que los datos recuperados eran idénticos o que las operaciones devolvían lo esperado, y las mediciones con mediana me ayudaron a no confundir el ruido del equipo con una tendencia real. Al preparar este portafolio volví a ejecutar cada programa y encontré que en dos entregas faltaba un archivo del que dependía el programa principal, y en otra faltaban las pruebas automáticas; sin esa revisión, el código no habría funcionado fuera de mi carpeta.</p>
+<p>Como futuro desarrollador de software, me llevo una forma de trabajar más que una lista de estructuras. Antes de programar conviene preguntarme qué operación se hará con más frecuencia, cuántos datos habrá y cómo llegarán, porque de eso depende si una lista, un árbol, un grafo o una tabla hash es la mejor opción. Después, medir y probar con casos favorables y desfavorables, porque una solución que solo funciona bien en el mejor caso no está optimizada, solo ha tenido suerte con los datos.</p></div>
+<div class="botones volver"><a class="boton" href="index.html">Volver al inicio</a><a class="boton principal" href="referencias.html">Referencias</a></div>
+</section></div>
+</main>
+<footer class="pie">
+  <div class="contenedor">
+    <p>Universidad Autónoma de Baja California · Facultad de Ciencias de la Ingeniería y Tecnología<br>Licenciatura en Desarrollo de Software · Estructura de Datos y Algoritmos · Docente: Abigail Moreno Cabrera</p>
+    <p>Daniel De Jesus Soto Lopez · Portafolio digital, Meta 5.2 · 2026</p>
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>

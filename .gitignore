@@ -1,0 +1,13 @@
+# Archivos que no deben publicarse
+__pycache__/
+*.pyc
+.venv/
+venv/
+.vscode/
+.env
+*.log
+Thumbs.db
+Desktop.ini
+.DS_Store
+# Datos que generan los experimentos al ejecutarse localmente
+datos_experimento/

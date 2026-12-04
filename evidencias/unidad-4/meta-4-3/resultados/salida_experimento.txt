@@ -1,0 +1,31 @@
+Python 3.14.0 - Windows 11
+Semilla: 42
+
+A_repetitivo_10KB      original    10,240 B  comprimido     2,421 B  reduccion   76.36 %  k=8    bits/byte 1.849  comp     7.035 ms  desc     7.620 ms  IDENTICO
+A_repetitivo_100KB     original   102,400 B  comprimido    23,752 B  reduccion   76.80 %  k=8    bits/byte 1.851  comp    69.572 ms  desc    75.436 ms  IDENTICO
+A_repetitivo_1024KB    original 1,048,576 B  comprimido   242,408 B  reduccion   76.88 %  k=8    bits/byte 1.849  comp   730.807 ms  desc   807.076 ms  IDENTICO
+B_texto_10KB           original    10,240 B  comprimido     5,736 B  reduccion   43.98 %  k=39   bits/byte 4.317  comp     8.404 ms  desc    15.102 ms  IDENTICO
+B_texto_100KB          original   102,400 B  comprimido    55,462 B  reduccion   45.84 %  k=39   bits/byte 4.317  comp    81.380 ms  desc   148.173 ms  IDENTICO
+B_texto_1024KB         original 1,048,576 B  comprimido   566,020 B  reduccion   46.02 %  k=39   bits/byte 4.317  comp   841.575 ms  desc  1528.340 ms  IDENTICO
+C_uniforme_10KB        original    10,240 B  comprimido    11,533 B  reduccion  -12.63 %  k=256  bits/byte 7.999  comp    11.895 ms  desc    27.338 ms  IDENTICO
+C_uniforme_100KB       original   102,400 B  comprimido   103,694 B  reduccion   -1.26 %  k=256  bits/byte 8.000  comp    91.002 ms  desc   253.631 ms  IDENTICO
+C_uniforme_1024KB      original 1,048,576 B  comprimido 1,049,870 B  reduccion   -0.12 %  k=256  bits/byte 8.000  comp   913.861 ms  desc  2633.657 ms  IDENTICO
+
+Tiempo por etapa con 1 MB (mediana de 5 repeticiones intercaladas, ms):
+  A_repetitivo   conteo  133.609  arbol  0.087  codigos  0.026  codificacion  609.089  decodificacion   804.668
+  B_texto        conteo  129.725  arbol  0.248  codigos  0.077  codificacion  709.660  decodificacion  1532.190
+  C_uniforme     conteo  131.157  arbol  1.424  codigos  0.397  codificacion  771.791  decodificacion  2571.963
+
+Memoria pico con tracemalloc (KB):
+  A_repetitivo      10,240 B  compresion       8.7  descompresion      25.4
+  A_repetitivo     102,400 B  compresion      52.3  descompresion     228.7
+  A_repetitivo   1,048,576 B  compresion     506.3  descompresion   2,354.7
+  B_texto           10,240 B  compresion      25.6  descompresion      36.0
+  B_texto          102,400 B  compresion     123.4  descompresion     267.3
+  B_texto        1,048,576 B  compresion   1,170.7  descompresion   2,678.6
+  C_uniforme        10,240 B  compresion     126.6  descompresion     104.2
+  C_uniforme       102,400 B  compresion     320.4  descompresion     390.8
+  C_uniforme     1,048,576 B  compresion   2,205.2  descompresion   3,227.2
+
+Verificacion: 9 de 9 archivos recuperados identicos
+Resultados guardados en resultados_huffman.csv y resultados_fases.csv

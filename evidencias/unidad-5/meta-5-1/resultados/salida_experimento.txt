@@ -1,0 +1,33 @@
+Python 3.14.0 - Windows 11
+Semilla 42, 500 busquedas por medicion, 21 repeticiones
+
+A_favorable       n=   100  cap=   160  alfa= 0.625  colisiones=   17  existente    comparaciones=     1.22  mediana=       320.8 ns  promedio=       476.5 ns
+A_favorable       n=   100  cap=   160  alfa= 0.625  colisiones=   17  inexistente  comparaciones=     0.64  mediana=       311.4 ns  promedio=       486.8 ns
+B_colisiones      n=   100  cap=   160  alfa= 0.625  colisiones=   99  existente    comparaciones=    51.19  mediana=     1,368.0 ns  promedio=     1,950.5 ns
+B_colisiones      n=   100  cap=   160  alfa= 0.625  colisiones=   99  inexistente  comparaciones=   100.00  mediana=     2,356.6 ns  promedio=     3,335.0 ns
+Lista_secuencial  n=   100  cap=        alfa=        colisiones=       existente    comparaciones=    50.78  mediana=     1,349.4 ns  promedio=     1,830.2 ns
+Lista_secuencial  n=   100  cap=        alfa=        colisiones=       inexistente  comparaciones=   100.00  mediana=     2,402.8 ns  promedio=     3,436.8 ns
+
+A_favorable       n= 1,000  cap=  2560  alfa=0.3906  colisiones=  181  existente    comparaciones=     1.19  mediana=       491.4 ns  promedio=       646.6 ns
+A_favorable       n= 1,000  cap=  2560  alfa=0.3906  colisiones=  181  inexistente  comparaciones=     0.39  mediana=       395.8 ns  promedio=       508.0 ns
+B_colisiones      n= 1,000  cap=  2560  alfa=0.3906  colisiones=  999  existente    comparaciones=   504.83  mediana=    11,601.0 ns  promedio=    14,921.8 ns
+B_colisiones      n= 1,000  cap=  2560  alfa=0.3906  colisiones=  999  inexistente  comparaciones= 1,000.00  mediana=    20,485.8 ns  promedio=    26,382.5 ns
+Lista_secuencial  n= 1,000  cap=        alfa=        colisiones=       existente    comparaciones=   502.60  mediana=    12,142.8 ns  promedio=    15,183.8 ns
+Lista_secuencial  n= 1,000  cap=        alfa=        colisiones=       inexistente  comparaciones= 1,000.00  mediana=    25,340.0 ns  promedio=    29,358.7 ns
+
+A_favorable       n=10,000  cap= 20480  alfa=0.4883  colisiones= 2047  existente    comparaciones=     1.26  mediana=       710.0 ns  promedio=       809.5 ns
+A_favorable       n=10,000  cap= 20480  alfa=0.4883  colisiones= 2047  inexistente  comparaciones=     0.47  mediana=       539.6 ns  promedio=       617.0 ns
+B_colisiones      n=10,000  cap= 20480  alfa=0.4883  colisiones= 9999  existente    comparaciones= 4,985.02  mediana=   140,459.4 ns  promedio=   145,322.2 ns
+B_colisiones      n=10,000  cap= 20480  alfa=0.4883  colisiones= 9999  inexistente  comparaciones=10,000.00  mediana=   281,541.0 ns  promedio=   287,509.7 ns
+Lista_secuencial  n=10,000  cap=        alfa=        colisiones=       existente    comparaciones= 4,963.45  mediana=   146,326.4 ns  promedio=   175,064.8 ns
+Lista_secuencial  n=10,000  cap=        alfa=        colisiones=       inexistente  comparaciones=10,000.00  mediana=   310,175.2 ns  promedio=   316,271.2 ns
+
+Insercion (mediana de 7 repeticiones):
+  n=   100  con_redimensionamiento  capacidad final=   160  redimensionamientos= 4  total=   0.189 ms  por insercion=  1891.0 ns
+  n=   100  capacidad_previa        capacidad final=   160  redimensionamientos= 0  total=   0.217 ms  por insercion=  2175.0 ns
+  n= 1,000  con_redimensionamiento  capacidad final=  2560  redimensionamientos= 8  total=   2.722 ms  por insercion=  2721.8 ns
+  n= 1,000  capacidad_previa        capacidad final=  2560  redimensionamientos= 0  total=   1.285 ms  por insercion=  1285.1 ns
+  n=10,000  con_redimensionamiento  capacidad final= 20480  redimensionamientos=11  total=  23.478 ms  por insercion=  2347.8 ns
+  n=10,000  capacidad_previa        capacidad final= 20480  redimensionamientos= 0  total=  11.307 ms  por insercion=  1130.7 ns
+
+Resultados guardados en resultados_hash.csv y resultados_insercion.csv

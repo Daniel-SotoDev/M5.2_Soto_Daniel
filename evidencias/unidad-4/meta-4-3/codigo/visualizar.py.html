@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>visualizar.py | Portafolio EDA - Daniel De Jesus Soto Lopez</title>
+<meta name="description" content="Código fuente visualizar.py">
+<link rel="stylesheet" href="../../../../assets/css/styles.css">
+<link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="marca" href="../../../../index.html">
+      <span class="marca-sello">EDA</span>
+      <span class="marca-texto">Portafolio digital<small>Daniel De Jesus Soto Lopez</small></span>
+    </a>
+    <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">Menú</button>
+    <nav aria-label="Navegación principal">
+      <ul class="menu" id="menu-principal"><li><a href="../../../../index.html">Inicio</a></li><li><a href="../../../../index.html#unidades">Unidades</a></li><li><a href="../../../../evidencias.html">Evidencias</a></li><li><a href="../../../../reflexion.html">Reflexión</a></li><li><a href="../../../../referencias.html">Referencias</a></li></ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+<div class="contenedor">
+<p class="migas"><a href="../../../../index.html">Inicio</a> / <a href="../../../../unidad-4.html#meta-4-3">Meta 4.3</a> / visualizar.py</p>
+<section class="seccion">
+<h1 class="titulo-seccion">visualizar.py</h1>
+<p>Meta 4.3. Archivo fuente original, 81 líneas. GitHub Pages no ejecuta Python: para probarlo, descárgalo y ejecútalo localmente con <code>py visualizar.py</code> junto con los demás archivos de la misma carpeta.</p>
+<div class="botones"><a class="boton principal" href="visualizar.py" download>Descargar visualizar.py</a><a class="boton" href="../../../../unidad-4.html#meta-4-3">Volver a la actividad</a></div>
+<pre class="visor"><code><span class="ln">&quot;&quot;&quot;Dibuja el arbol de Huffman de la prueba de escritorio (requiere matplotlib).</span><span class="ln"> </span><span class="ln">Ejecutar con:  py visualizar.py [texto]</span><span class="ln">&quot;&quot;&quot;</span><span class="ln"> </span><span class="ln">import sys</span><span class="ln"> </span><span class="ln">import matplotlib</span><span class="ln">matplotlib.use(&quot;Agg&quot;)</span><span class="ln">import matplotlib.pyplot as plt</span><span class="ln"> </span><span class="ln">import huffman</span><span class="ln">from main import TEXTO_ESCRITORIO</span><span class="ln"> </span><span class="ln"> </span><span class="ln">def posiciones(raiz):</span><span class="ln">    &quot;&quot;&quot;x segun el orden de las hojas de izquierda a derecha, y segun la profundidad.&quot;&quot;&quot;</span><span class="ln">    pos = {}</span><span class="ln">    contador = [0]</span><span class="ln"> </span><span class="ln">    def visitar(nodo, nivel):</span><span class="ln">        if nodo.es_hoja():</span><span class="ln">            pos[nodo] = (contador[0], -nivel)</span><span class="ln">            contador[0] += 1</span><span class="ln">            return</span><span class="ln">        visitar(nodo.izquierdo, nivel + 1)</span><span class="ln">        visitar(nodo.derecho, nivel + 1)</span><span class="ln">        pos[nodo] = ((pos[nodo.izquierdo][0] + pos[nodo.derecho][0]) / 2, -nivel)</span><span class="ln"> </span><span class="ln">    visitar(raiz, 0)</span><span class="ln">    return pos</span><span class="ln"> </span><span class="ln"> </span><span class="ln">def dibujar(texto, ruta):</span><span class="ln">    datos = texto.encode(&quot;utf-8&quot;)</span><span class="ln">    raiz = huffman.construir_arbol(huffman.contar_frecuencias(datos))</span><span class="ln">    codigos = huffman.generar_codigos(raiz)</span><span class="ln">    pos = posiciones(raiz)</span><span class="ln"> </span><span class="ln">    hojas = sum(1 for n in pos if n.es_hoja())</span><span class="ln">    niveles = -min(y for _, y in pos.values())</span><span class="ln">    fig, ax = plt.subplots(figsize=(1.45 * hojas + 1, 1.35 * niveles + 1.4))</span><span class="ln"> </span><span class="ln">    for nodo, (x, y) in pos.items():</span><span class="ln">        if nodo.es_hoja():</span><span class="ln">            continue</span><span class="ln">        for hijo, bit in ((nodo.izquierdo, &quot;0&quot;), (nodo.derecho, &quot;1&quot;)):</span><span class="ln">            hx, hy = pos[hijo]</span><span class="ln">            ax.plot([x, hx], [y, hy], color=&quot;#555555&quot;, lw=1.4, zorder=1)</span><span class="ln">            ax.text((x + hx) / 2 + (-0.13 if bit == &quot;0&quot; else 0.13), (y + hy) / 2 + 0.05, bit,</span><span class="ln">                    ha=&quot;center&quot;, va=&quot;center&quot;, fontsize=12, fontweight=&quot;bold&quot;, color=&quot;#C0392B&quot;,</span><span class="ln">                    bbox=dict(boxstyle=&quot;round,pad=0.12&quot;, fc=&quot;white&quot;, ec=&quot;none&quot;), zorder=3)</span><span class="ln"> </span><span class="ln">    for nodo, (x, y) in pos.items():</span><span class="ln">        if nodo.es_hoja():</span><span class="ln">            ax.text(x, y, f&quot;{huffman.describir_simbolo(nodo.simbolo)}\n{nodo.frecuencia}&quot;,</span><span class="ln">                    ha=&quot;center&quot;, va=&quot;center&quot;, fontsize=12, linespacing=1.25,</span><span class="ln">                    bbox=dict(boxstyle=&quot;round,pad=0.45&quot;, fc=&quot;#DCEBFA&quot;, ec=&quot;#2E6DA4&quot;, lw=1.6), zorder=4)</span><span class="ln">            ax.text(x, y - 0.5, codigos[nodo.simbolo], ha=&quot;center&quot;, va=&quot;center&quot;,</span><span class="ln">                    fontsize=10.5, family=&quot;monospace&quot;, color=&quot;#1F3B57&quot;, zorder=4)</span><span class="ln">        else:</span><span class="ln">            ax.scatter([x], [y], s=1500, c=&quot;#F3F3F3&quot;, edgecolors=&quot;#444444&quot;, linewidths=1.6, zorder=2)</span><span class="ln">            ax.text(x, y, str(nodo.frecuencia), ha=&quot;center&quot;, va=&quot;center&quot;, fontsize=12,</span><span class="ln">                    fontweight=&quot;bold&quot;, zorder=4)</span><span class="ln">            ax.text(x, y + 0.36, f&quot;N{nodo.orden - 255}&quot;, ha=&quot;center&quot;, va=&quot;center&quot;,</span><span class="ln">                    fontsize=9, color=&quot;#666666&quot;, zorder=4)</span><span class="ln"> </span><span class="ln">    xs = [x for x, _ in pos.values()]</span><span class="ln">    ax.set_xlim(min(xs) - 0.7, max(xs) + 0.7)</span><span class="ln">    ax.set_ylim(-niveles - 0.85, 0.65)</span><span class="ln">    ax.axis(&quot;off&quot;)</span><span class="ln">    ax.set_title(f&quot;Texto: \&quot;{texto}\&quot;   (hojas: símbolo y frecuencia; debajo, su código)&quot;,</span><span class="ln">                 fontsize=10.5, color=&quot;#333333&quot;)</span><span class="ln">    fig.tight_layout()</span><span class="ln">    fig.savefig(ruta, dpi=200)</span><span class="ln">    plt.close(fig)</span><span class="ln">    print(f&quot;Imagen guardada en {ruta}&quot;)</span><span class="ln"> </span><span class="ln"> </span><span class="ln">if __name__ == &quot;__main__&quot;:</span><span class="ln">    dibujar(sys.argv[1] if len(sys.argv) &gt; 1 else TEXTO_ESCRITORIO, &quot;arbol_huffman.png&quot;)</span></code></pre>
+</section></div>
+</main>
+<footer class="pie">
+  <div class="contenedor">
+    <p>Universidad Autónoma de Baja California · Facultad de Ciencias de la Ingeniería y Tecnología<br>Licenciatura en Desarrollo de Software · Estructura de Datos y Algoritmos · Docente: Abigail Moreno Cabrera</p>
+    <p>Daniel De Jesus Soto Lopez · Portafolio digital, Meta 5.2 · 2026</p>
+  </div>
+</footer>
+<script src="../../../../assets/js/main.js"></script>
+</body>
+</html>

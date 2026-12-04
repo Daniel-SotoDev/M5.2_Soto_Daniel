@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>visualizar.py | Portafolio EDA - Daniel De Jesus Soto Lopez</title>
+<meta name="description" content="Código fuente visualizar.py">
+<link rel="stylesheet" href="../../../../assets/css/styles.css">
+<link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="marca" href="../../../../index.html">
+      <span class="marca-sello">EDA</span>
+      <span class="marca-texto">Portafolio digital<small>Daniel De Jesus Soto Lopez</small></span>
+    </a>
+    <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">Menú</button>
+    <nav aria-label="Navegación principal">
+      <ul class="menu" id="menu-principal"><li><a href="../../../../index.html">Inicio</a></li><li><a href="../../../../index.html#unidades">Unidades</a></li><li><a href="../../../../evidencias.html">Evidencias</a></li><li><a href="../../../../reflexion.html">Reflexión</a></li><li><a href="../../../../referencias.html">Referencias</a></li></ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+<div class="contenedor">
+<p class="migas"><a href="../../../../index.html">Inicio</a> / <a href="../../../../unidad-4.html#meta-4-2">Meta 4.2</a> / visualizar.py</p>
+<section class="seccion">
+<h1 class="titulo-seccion">visualizar.py</h1>
+<p>Meta 4.2. Archivo fuente original, 91 líneas. GitHub Pages no ejecuta Python: para probarlo, descárgalo y ejecútalo localmente con <code>py visualizar.py</code> junto con los demás archivos de la misma carpeta.</p>
+<div class="botones"><a class="boton principal" href="visualizar.py" download>Descargar visualizar.py</a><a class="boton" href="../../../../unidad-4.html#meta-4-2">Volver a la actividad</a></div>
+<pre class="visor"><code><span class="ln">import matplotlib</span><span class="ln"> </span><span class="ln">matplotlib.use(&quot;Agg&quot;)</span><span class="ln">import matplotlib.pyplot as plt</span><span class="ln"> </span><span class="ln">from arbol_bst import ArbolBinarioBusqueda</span><span class="ln">from experimento_arbol import orden_equilibrado</span><span class="ln">from main import IDENTIFICADORES</span><span class="ln"> </span><span class="ln">COLOR_RAIZ = &quot;#1F4E79&quot;</span><span class="ln">COLOR_NODO = &quot;#D9E2F3&quot;</span><span class="ln">COLOR_HOJA = &quot;#E2EFDA&quot;</span><span class="ln">COLOR_LINEA = &quot;#595959&quot;</span><span class="ln"> </span><span class="ln"> </span><span class="ln">def posiciones(arbol):</span><span class="ln">    &quot;&quot;&quot;Calcula (x, nivel) de cada nodo con un inorden iterativo.&quot;&quot;&quot;</span><span class="ln">    pos = {}</span><span class="ln">    pila = []</span><span class="ln">    actual, nivel, x = arbol.raiz, 0, 0</span><span class="ln">    while pila or actual is not None:</span><span class="ln">        while actual is not None:</span><span class="ln">            pila.append((actual, nivel))</span><span class="ln">            actual, nivel = actual.izquierdo, nivel + 1</span><span class="ln">        actual, nivel = pila.pop()</span><span class="ln">        pos[actual] = (x, nivel)</span><span class="ln">        x += 1</span><span class="ln">        actual, nivel = actual.derecho, nivel + 1</span><span class="ln">    return pos</span><span class="ln"> </span><span class="ln"> </span><span class="ln">def dibujar(arbol, archivo, titulo, ancho, alto, diametro=26, fuente=10):</span><span class="ln">    pos = posiciones(arbol)</span><span class="ln">    altura = arbol.altura()</span><span class="ln">    fig, ax = plt.subplots(figsize=(ancho, alto), dpi=200)</span><span class="ln"> </span><span class="ln">    for nodo, (x, y) in pos.items():</span><span class="ln">        for hijo in (nodo.izquierdo, nodo.derecho):</span><span class="ln">            if hijo is not None:</span><span class="ln">                hx, hy = pos[hijo]</span><span class="ln">                ax.plot([x, hx], [-y, -hy], color=COLOR_LINEA, lw=1.2, zorder=1)</span><span class="ln"> </span><span class="ln">    # Los marcadores tienen tamano fijo en puntos, asi los nodos son circulos</span><span class="ln">    # aunque la escala horizontal y vertical sea distinta</span><span class="ln">    for nodo, (x, y) in pos.items():</span><span class="ln">        if nodo is arbol.raiz:</span><span class="ln">            relleno, texto = COLOR_RAIZ, &quot;white&quot;</span><span class="ln">        elif nodo.izquierdo is None and nodo.derecho is None:</span><span class="ln">            relleno, texto = COLOR_HOJA, &quot;black&quot;</span><span class="ln">        else:</span><span class="ln">            relleno, texto = COLOR_NODO, &quot;black&quot;</span><span class="ln">        ax.scatter([x], [-y], s=diametro ** 2, facecolor=relleno,</span><span class="ln">                   edgecolor=&quot;#1F3864&quot;, linewidths=1.2, zorder=2)</span><span class="ln">        ax.text(x, -y, str(nodo.valor), ha=&quot;center&quot;, va=&quot;center&quot;,</span><span class="ln">                fontsize=fuente, color=texto, weight=&quot;bold&quot;, zorder=3)</span><span class="ln"> </span><span class="ln">    # Etiquetas de nivel a la izquierda</span><span class="ln">    for nivel in range(altura + 1):</span><span class="ln">        ax.text(-1.0, -nivel, f&quot;Nivel {nivel}&quot;, ha=&quot;right&quot;, va=&quot;center&quot;,</span><span class="ln">                fontsize=fuente - 1, color=&quot;#404040&quot;)</span><span class="ln">        ax.axhline(-nivel, color=&quot;#E6E6E6&quot;, lw=0.6, zorder=0)</span><span class="ln"> </span><span class="ln">    ax.set_xlim(-2.6, len(pos) - 0.4)</span><span class="ln">    ax.set_ylim(-altura - 0.6, 0.6)</span><span class="ln">    ax.axis(&quot;off&quot;)</span><span class="ln">    ax.set_title(titulo, fontsize=fuente + 1, pad=6)</span><span class="ln">    fig.tight_layout()</span><span class="ln">    fig.savefig(archivo, bbox_inches=&quot;tight&quot;, facecolor=&quot;white&quot;)</span><span class="ln">    plt.close(fig)</span><span class="ln">    print(f&quot;Imagen guardada: {archivo} (altura {altura}, {len(arbol)} nodos)&quot;)</span><span class="ln"> </span><span class="ln"> </span><span class="ln">def main():</span><span class="ln">    principal = ArbolBinarioBusqueda(IDENTIFICADORES)</span><span class="ln">    dibujar(principal, &quot;arbol_bst.png&quot;,</span><span class="ln">            &quot;BST principal (raíz en azul oscuro, hojas en verde)&quot;, 8, 3.4,</span><span class="ln">            diametro=30, fuente=12)</span><span class="ln"> </span><span class="ln">    claves = list(range(10, 160, 10))  # 15 identificadores simulados</span><span class="ln">    equilibrado = ArbolBinarioBusqueda(orden_equilibrado(claves))</span><span class="ln">    dibujar(equilibrado, &quot;arbol_equilibrado.png&quot;,</span><span class="ln">            &quot;Inserción por medianas: altura 3&quot;, 9, 2.6, diametro=30)</span><span class="ln"> </span><span class="ln">    degenerado = ArbolBinarioBusqueda(claves)</span><span class="ln">    dibujar(degenerado, &quot;arbol_degenerado.png&quot;,</span><span class="ln">            &quot;Inserción ascendente: altura 14&quot;, 9, 5.0,</span><span class="ln">            diametro=26, fuente=8)</span><span class="ln"> </span><span class="ln"> </span><span class="ln">if __name__ == &quot;__main__&quot;:</span><span class="ln">    main()</span></code></pre>
+</section></div>
+</main>
+<footer class="pie">
+  <div class="contenedor">
+    <p>Universidad Autónoma de Baja California · Facultad de Ciencias de la Ingeniería y Tecnología<br>Licenciatura en Desarrollo de Software · Estructura de Datos y Algoritmos · Docente: Abigail Moreno Cabrera</p>
+    <p>Daniel De Jesus Soto Lopez · Portafolio digital, Meta 5.2 · 2026</p>
+  </div>
+</footer>
+<script src="../../../../assets/js/main.js"></script>
+</body>
+</html>

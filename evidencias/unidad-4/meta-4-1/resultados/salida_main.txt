@@ -1,0 +1,173 @@
+
+======================================================================
+1. CONSTRUCCION DE LA RED (datos simulados)
+======================================================================
+Centro -> Almacen Norte (8), Almacen Sur (12), Punto B (20)
+Almacen Norte -> Centro (8), Punto A (6), Punto B (9)
+Almacen Sur -> Centro (12), Punto B (6), Punto C (14)
+Punto A -> Almacen Norte (6), Punto C (9), Cliente 1 (15)
+Punto B -> Centro (20), Almacen Norte (9), Almacen Sur (6), Punto C (4)
+Punto C -> Almacen Sur (14), Punto A (9), Punto B (4), Cliente 1 (7)
+Cliente 1 -> Punto A (15), Punto C (7)
+Bodega Remota -> Cliente 3 (5)
+Cliente 3 -> Bodega Remota (5)
+
+Numero de vertices: 9
+Numero de aristas:  12
+
+======================================================================
+2. RUTA MINIMA EN LA RED BASE: Centro -> Cliente 1
+======================================================================
+Origen:  Centro
+Destino: Cliente 1
+Ruta:    Centro -> Almacen Norte -> Punto B -> Punto C -> Cliente 1
+Costo total: 28
+
+======================================================================
+3. OPERACIONES BASICAS
+======================================================================
+Agregar vertice 'Cliente 2': existe = True, vertices 9 -> 10
+Agregar aristas Punto B-Cliente 2 (6) y Cliente 1-Cliente 2 (3): aristas 12 -> 14
+Peso consultado en sentido inverso (Cliente 2 -> Punto B): 6
+Vecinos de 'Punto B': {'Centro': 20, 'Almacen Norte': 9, 'Almacen Sur': 6, 'Punto C': 4, 'Cliente 2': 6}
+
+======================================================================
+4. RED ACTUALIZADA
+======================================================================
+Centro -> Almacen Norte (8), Almacen Sur (12), Punto B (20)
+Almacen Norte -> Centro (8), Punto A (6), Punto B (9)
+Almacen Sur -> Centro (12), Punto B (6), Punto C (14)
+Punto A -> Almacen Norte (6), Punto C (9), Cliente 1 (15)
+Punto B -> Centro (20), Almacen Norte (9), Almacen Sur (6), Punto C (4), Cliente 2 (6)
+Punto C -> Almacen Sur (14), Punto A (9), Punto B (4), Cliente 1 (7)
+Cliente 1 -> Punto A (15), Punto C (7), Cliente 2 (3)
+Bodega Remota -> Cliente 3 (5)
+Cliente 3 -> Bodega Remota (5)
+Cliente 2 -> Punto B (6), Cliente 1 (3)
+
+Numero de vertices: 10
+Numero de aristas:  14
+
+======================================================================
+5. RECORRIDOS DESDE 'Centro'
+======================================================================
+BFS: Centro -> Almacen Norte -> Almacen Sur -> Punto B -> Punto A -> Punto C -> Cliente 2 -> Cliente 1
+DFS: Centro -> Almacen Norte -> Punto A -> Punto C -> Almacen Sur -> Punto B -> Cliente 2 -> Cliente 1
+
+======================================================================
+6. CONECTIVIDAD
+======================================================================
+La red es conexa: False
+Componentes conexas encontradas: 2
+  Componente 1: Centro, Almacen Norte, Almacen Sur, Punto B, Punto A, Punto C, Cliente 2, Cliente 1
+  Componente 2: Bodega Remota, Cliente 3
+Hay camino Centro -> Cliente 1: True
+Hay camino Centro -> Cliente 3: False
+
+======================================================================
+7. RUTA MINIMA (DIJKSTRA)
+======================================================================
+Origen:  Centro
+Destino: Cliente 1
+Ruta:    Centro -> Almacen Norte -> Punto B -> Cliente 2 -> Cliente 1
+Costo total: 26
+
+Distancias minimas desde Centro a cada punto alcanzable:
+  Centro         0
+  Almacen Norte  8
+  Almacen Sur    12
+  Punto A        14
+  Punto B        17
+  Punto C        21
+  Cliente 2      23
+  Cliente 1      26
+
+Origen:  Centro
+Destino: Cliente 3
+Resultado: no existe una ruta entre ambos puntos.
+
+======================================================================
+8. VALIDACIONES
+======================================================================
+[RECHAZADO] Agregar arista Centro-Punto C con peso -5: Peso negativo (-5) no permitido: Dijkstra requiere pesos >= 0.
+[RECHAZADO] Agregar vertice duplicado 'Centro': El vertice 'Centro' ya existe.
+[RECHAZADO] Agregar arista hacia vertice inexistente 'Punto Z': El vertice 'Punto Z' no existe en el grafo.
+[RECHAZADO] Agregar lazo Punto A-Punto A: No se permiten lazos (arista de un vertice a si mismo).
+[RECHAZADO] Agregar arista con peso no numerico 'diez': El peso debe ser numerico (se recibio 'diez').
+[RECHAZADO] Agregar arista duplicada Centro-Almacen Norte: La arista Centro - Almacen Norte ya existe.
+[RECHAZADO] Eliminar arista inexistente Centro-Cliente 1: La arista Centro - Cliente 1 no existe.
+[RECHAZADO] Eliminar vertice inexistente 'Punto Z': El vertice 'Punto Z' no existe en el grafo.
+[RECHAZADO] Ruta con origen inexistente 'Punto Z': El vertice 'Punto Z' no existe en el grafo.
+[RECHAZADO] Ruta con destino inexistente 'Punto Z': El vertice 'Punto Z' no existe en el grafo.
+
+La red sigue intacta: V = 10, E = 14
+
+======================================================================
+9. ELIMINACION DE ARISTAS Y VERTICES
+======================================================================
+  Agregado 'Punto Temporal' con 2 aristas -> V = 11, E = 16
+  Eliminar arista Punto Temporal-Centro -> existe en algun sentido: False; E = 15
+  Eliminar vertice 'Punto Temporal' -> existe: False; aparece en vecinos de Punto A: False; V = 10, E = 14
+
+======================================================================
+10. RESUMEN DE PRUEBAS
+======================================================================
+Prueba  1 | Correcto | Agregar vertice 'Cliente 2'
+           Esperado: Vertice creado; V pasa de 9 a 10
+           Obtenido: existe = True; V = 10
+Prueba  2 | Correcto | Agregar aristas Punto B-Cliente 2 (6) y Cliente 1-Cliente 2 (3)
+           Esperado: E pasa de 12 a 14; peso visible en ambos sentidos
+           Obtenido: E = 14; peso inverso = 6
+Prueba  3 | Correcto | Consultar vecinos de 'Punto B'
+           Esperado: Centro 20, Almacen Norte 9, Almacen Sur 6, Punto C 4, Cliente 2 6
+           Obtenido: Centro 20, Almacen Norte 9, Almacen Sur 6, Punto C 4, Cliente 2 6
+Prueba  4 | Correcto | BFS desde Centro
+           Esperado: Centro -> Almacen Norte -> Almacen Sur -> Punto B -> Punto A -> Punto C -> Cliente 2 -> Cliente 1
+           Obtenido: Centro -> Almacen Norte -> Almacen Sur -> Punto B -> Punto A -> Punto C -> Cliente 2 -> Cliente 1
+Prueba  5 | Correcto | DFS desde Centro
+           Esperado: Centro -> Almacen Norte -> Punto A -> Punto C -> Almacen Sur -> Punto B -> Cliente 2 -> Cliente 1
+           Obtenido: Centro -> Almacen Norte -> Punto A -> Punto C -> Almacen Sur -> Punto B -> Cliente 2 -> Cliente 1
+Prueba  6 | Correcto | Ruta minima Centro -> Cliente 1
+           Esperado: Centro -> Almacen Norte -> Punto B -> Cliente 2 -> Cliente 1; costo 26
+           Obtenido: Centro -> Almacen Norte -> Punto B -> Cliente 2 -> Cliente 1; costo 26
+Prueba  7 | Correcto | Ruta Centro -> Cliente 3 (zona sin conexion)
+           Esperado: Informa que no existe ruta, sin error
+           Obtenido: Sin ruta
+Prueba  8 | Correcto | Arista con peso negativo (-5)
+           Esperado: Rechazada por peso negativo
+           Obtenido: Rechazado: Peso negativo (-5) no permitido: Dijkstra requiere pesos >= 0.
+Prueba  9 | Correcto | Vertice duplicado 'Centro'
+           Esperado: Rechazado por duplicado
+           Obtenido: Rechazado: El vertice 'Centro' ya existe.
+Prueba 10 | Correcto | Arista hacia vertice inexistente
+           Esperado: Rechazada
+           Obtenido: Rechazado: El vertice 'Punto Z' no existe en el grafo.
+Prueba 11 | Correcto | Arista invalida (lazo Punto A-Punto A)
+           Esperado: Rechazada
+           Obtenido: Rechazado: No se permiten lazos (arista de un vertice a si mismo).
+Prueba 12 | Correcto | Arista con peso no numerico
+           Esperado: Rechazada
+           Obtenido: Rechazado: El peso debe ser numerico (se recibio 'diez').
+Prueba 13 | Correcto | Arista duplicada Centro-Almacen Norte
+           Esperado: Rechazada; peso original 8
+           Obtenido: Rechazado: La arista Centro - Almacen Norte ya existe; peso = 8
+Prueba 14 | Correcto | Eliminar arista inexistente
+           Esperado: Rechazada
+           Obtenido: Rechazado: La arista Centro - Cliente 1 no existe.
+Prueba 15 | Correcto | Eliminar vertice inexistente
+           Esperado: Rechazado
+           Obtenido: Rechazado: El vertice 'Punto Z' no existe en el grafo.
+Prueba 16 | Correcto | Dijkstra con origen inexistente
+           Esperado: Rechazado
+           Obtenido: Rechazado: El vertice 'Punto Z' no existe en el grafo.
+Prueba 17 | Correcto | Dijkstra con destino inexistente
+           Esperado: Rechazado
+           Obtenido: Rechazado: El vertice 'Punto Z' no existe en el grafo.
+Prueba 18 | Correcto | Eliminar arista Punto Temporal-Centro
+           Esperado: La arista desaparece en ambos sentidos; E disminuye en 1
+           Obtenido: existe = False; E = 15
+Prueba 19 | Correcto | Eliminar vertice 'Punto Temporal' (con 1 arista restante)
+           Esperado: Se borra el vertice y su arista con Punto A; V = 10, E = 14
+           Obtenido: existe = False; V = 10, E = 14
+
+Pruebas correctas: 19 de 19

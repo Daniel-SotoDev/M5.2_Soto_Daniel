@@ -1,0 +1,39 @@
+test_archivo_ida_y_vuelta (test_huffman.PruebasArchivos.test_archivo_ida_y_vuelta) ... ok
+test_archivo_inexistente (test_huffman.PruebasArchivos.test_archivo_inexistente) ... ok
+test_archivo_vacio (test_huffman.PruebasArchivos.test_archivo_vacio) ... ok
+test_huff_invalido_por_consola (test_huffman.PruebasArchivos.test_huff_invalido_por_consola) ... ok
+test_verificar (test_huffman.PruebasArchivos.test_verificar) ... ok
+test_codificar_bits (test_huffman.PruebasCodificacion.test_codificar_bits) ... ok
+test_decodificar (test_huffman.PruebasCodificacion.test_decodificar) ... ok
+test_datos_sobrantes (test_huffman.PruebasFormatoInvalido.test_datos_sobrantes) ... ok
+test_datos_truncados (test_huffman.PruebasFormatoInvalido.test_datos_truncados) ... ok
+test_demasiado_corto (test_huffman.PruebasFormatoInvalido.test_demasiado_corto) ... ok
+test_firma_incorrecta (test_huffman.PruebasFormatoInvalido.test_firma_incorrecta) ... ok
+test_tabla_incompleta (test_huffman.PruebasFormatoInvalido.test_tabla_incompleta) ... ok
+test_tamano_alterado (test_huffman.PruebasFormatoInvalido.test_tamano_alterado) ... ok
+test_texto_plano_como_huff (test_huffman.PruebasFormatoInvalido.test_texto_plano_como_huff) ... ok
+test_bits_igual_a_suma_de_nodos_internos (test_huffman.PruebasFrecuenciasYArbol.test_bits_igual_a_suma_de_nodos_internos) ... ok
+test_codigos_libres_de_prefijo (test_huffman.PruebasFrecuenciasYArbol.test_codigos_libres_de_prefijo) ... ok
+test_codigos_prueba_escritorio (test_huffman.PruebasFrecuenciasYArbol.test_codigos_prueba_escritorio) ... ok
+test_combinaciones_prueba_escritorio (test_huffman.PruebasFrecuenciasYArbol.test_combinaciones_prueba_escritorio) ... ok
+test_desempate_determinista (test_huffman.PruebasFrecuenciasYArbol.test_desempate_determinista) ... ok
+test_desempate_no_depende_del_orden_del_diccionario (test_huffman.PruebasFrecuenciasYArbol.test_desempate_no_depende_del_orden_del_diccionario) ... ok
+test_frecuencia_raiz_igual_al_total (test_huffman.PruebasFrecuenciasYArbol.test_frecuencia_raiz_igual_al_total) ... ok
+test_frecuencias (test_huffman.PruebasFrecuenciasYArbol.test_frecuencias) ... ok
+test_frecuencias_vacio (test_huffman.PruebasFrecuenciasYArbol.test_frecuencias_vacio) ... ok
+test_mas_frecuente_no_tiene_codigo_mas_largo (test_huffman.PruebasFrecuenciasYArbol.test_mas_frecuente_no_tiene_codigo_mas_largo) ... ok
+test_dos_simbolos (test_huffman.PruebasIdaYVuelta.test_dos_simbolos) ... ok
+test_iguales_frecuencias (test_huffman.PruebasIdaYVuelta.test_iguales_frecuencias) ... ok
+test_repetitivo (test_huffman.PruebasIdaYVuelta.test_repetitivo) ... ok
+test_texto_normal (test_huffman.PruebasIdaYVuelta.test_texto_normal) ... ok
+test_todos_los_bytes_aleatorios (test_huffman.PruebasIdaYVuelta.test_todos_los_bytes_aleatorios) ... ok
+test_un_byte (test_huffman.PruebasIdaYVuelta.test_un_byte) ... ok
+test_un_solo_simbolo (test_huffman.PruebasIdaYVuelta.test_un_solo_simbolo) ... ok
+test_utf8 (test_huffman.PruebasIdaYVuelta.test_utf8) ... ok
+test_vacio (test_huffman.PruebasIdaYVuelta.test_vacio) ... ok
+test_varios_textos_aleatorios (test_huffman.PruebasIdaYVuelta.test_varios_textos_aleatorios) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.282s
+
+OK

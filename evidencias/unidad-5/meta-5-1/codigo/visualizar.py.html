@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>visualizar.py | Portafolio EDA - Daniel De Jesus Soto Lopez</title>
+<meta name="description" content="Código fuente visualizar.py">
+<link rel="stylesheet" href="../../../../assets/css/styles.css">
+<link rel="icon" href="../../../../assets/img/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="cabecera">
+  <div class="contenedor">
+    <a class="marca" href="../../../../index.html">
+      <span class="marca-sello">EDA</span>
+      <span class="marca-texto">Portafolio digital<small>Daniel De Jesus Soto Lopez</small></span>
+    </a>
+    <button class="menu-boton" type="button" aria-expanded="false" aria-controls="menu-principal">Menú</button>
+    <nav aria-label="Navegación principal">
+      <ul class="menu" id="menu-principal"><li><a href="../../../../index.html">Inicio</a></li><li><a href="../../../../index.html#unidades">Unidades</a></li><li><a href="../../../../evidencias.html">Evidencias</a></li><li><a href="../../../../reflexion.html">Reflexión</a></li><li><a href="../../../../referencias.html">Referencias</a></li></ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido">
+<div class="contenedor">
+<p class="migas"><a href="../../../../index.html">Inicio</a> / <a href="../../../../unidad-5.html#meta-5-1">Meta 5.1</a> / visualizar.py</p>
+<section class="seccion">
+<h1 class="titulo-seccion">visualizar.py</h1>
+<p>Meta 5.1. Archivo fuente original, 61 líneas. GitHub Pages no ejecuta Python: para probarlo, descárgalo y ejecútalo localmente con <code>py visualizar.py</code> junto con los demás archivos de la misma carpeta.</p>
+<div class="botones"><a class="boton principal" href="visualizar.py" download>Descargar visualizar.py</a><a class="boton" href="../../../../unidad-5.html#meta-5-1">Volver a la actividad</a></div>
+<pre class="visor"><code><span class="ln">import matplotlib</span><span class="ln">matplotlib.use(&quot;Agg&quot;)</span><span class="ln">import matplotlib.pyplot as plt</span><span class="ln">from matplotlib.patches import FancyBboxPatch</span><span class="ln"> </span><span class="ln">from main import NUEVOS, PRODUCTOS</span><span class="ln">from tabla_hash import TablaHash</span><span class="ln"> </span><span class="ln"> </span><span class="ln">def dibujar_tabla(ax, tabla, titulo, resaltar):</span><span class="ln">    filas = tabla.capacidad</span><span class="ln">    for i, cubeta in enumerate(tabla.buckets):</span><span class="ln">        y = filas - 1 - i</span><span class="ln">        ax.add_patch(FancyBboxPatch((0, y + 0.12), 0.75, 0.76, boxstyle=&quot;round,pad=0.02&quot;,</span><span class="ln">                                    fc=&quot;#E8E8E8&quot;, ec=&quot;#555555&quot;, lw=1))</span><span class="ln">        ax.text(0.375, y + 0.5, str(i), ha=&quot;center&quot;, va=&quot;center&quot;, fontsize=10, fontweight=&quot;bold&quot;)</span><span class="ln">        x = 0.75</span><span class="ln">        if not cubeta:</span><span class="ln">            ax.text(x + 0.25, y + 0.5, &quot;[ ]&quot;, ha=&quot;left&quot;, va=&quot;center&quot;, fontsize=9, color=&quot;#888888&quot;)</span><span class="ln">        for p in cubeta:</span><span class="ln">            ax.annotate(&quot;&quot;, xy=(x + 0.45, y + 0.5), xytext=(x + 0.02, y + 0.5),</span><span class="ln">                        arrowprops=dict(arrowstyle=&quot;-&gt;&quot;, color=&quot;#444444&quot;, lw=1.1))</span><span class="ln">            x += 0.45</span><span class="ln">            color = &quot;#F9D6D5&quot; if i == resaltar else &quot;#DCEBFA&quot;</span><span class="ln">            borde = &quot;#B03A2E&quot; if i == resaltar else &quot;#2E6DA4&quot;</span><span class="ln">            ax.add_patch(FancyBboxPatch((x, y + 0.14), 0.95, 0.72, boxstyle=&quot;round,pad=0.02&quot;,</span><span class="ln">                                        fc=color, ec=borde, lw=1.3))</span><span class="ln">            ax.text(x + 0.475, y + 0.5, str(p.codigo), ha=&quot;center&quot;, va=&quot;center&quot;, fontsize=10)</span><span class="ln">            x += 0.95</span><span class="ln">    ax.set_xlim(-0.1, 5.15)</span><span class="ln">    ax.set_ylim(-0.2, filas + 0.1)</span><span class="ln">    ax.axis(&quot;off&quot;)</span><span class="ln">    ax.set_title(titulo, fontsize=10.5)</span><span class="ln"> </span><span class="ln"> </span><span class="ln">def main():</span><span class="ln">    tabla = TablaHash(capacidad=10)</span><span class="ln">    for p in PRODUCTOS:</span><span class="ln">        tabla.insertar(p)</span><span class="ln">    estado_inicial = TablaHash(capacidad=10)</span><span class="ln">    for p in PRODUCTOS:</span><span class="ln">        estado_inicial.insertar(p)</span><span class="ln"> </span><span class="ln">    tabla.eliminar(111)</span><span class="ln">    for p in NUEVOS:</span><span class="ln">        tabla.insertar(p)</span><span class="ln"> </span><span class="ln">    fig, (izq, der) = plt.subplots(1, 2, figsize=(10, 6.6),</span><span class="ln">                                   gridspec_kw={&quot;width_ratios&quot;: [1, 1]})</span><span class="ln">    dibujar_tabla(izq, estado_inicial,</span><span class="ln">                  &quot;a) Capacidad 10, 6 registros, α = 0.60\nColisión en la cubeta 1 (101, 111, 121)&quot;, 1)</span><span class="ln">    dibujar_tabla(der, tabla,</span><span class="ln">                  &quot;b) Después del rehashing: capacidad 20, 8 registros, α = 0.40\n&quot;</span><span class="ln">                  &quot;(111 eliminado; 650, 763 y 874 insertados)&quot;, 1)</span><span class="ln">    fig.tight_layout()</span><span class="ln">    fig.savefig(&quot;tabla_hash_colisiones.png&quot;, dpi=200)</span><span class="ln">    print(&quot;Imagen guardada en tabla_hash_colisiones.png&quot;)</span><span class="ln"> </span><span class="ln"> </span><span class="ln">if __name__ == &quot;__main__&quot;:</span><span class="ln">    main()</span></code></pre>
+</section></div>
+</main>
+<footer class="pie">
+  <div class="contenedor">
+    <p>Universidad Autónoma de Baja California · Facultad de Ciencias de la Ingeniería y Tecnología<br>Licenciatura en Desarrollo de Software · Estructura de Datos y Algoritmos · Docente: Abigail Moreno Cabrera</p>
+    <p>Daniel De Jesus Soto Lopez · Portafolio digital, Meta 5.2 · 2026</p>
+  </div>
+</footer>
+<script src="../../../../assets/js/main.js"></script>
+</body>
+</html>

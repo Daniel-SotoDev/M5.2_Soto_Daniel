@@ -1,0 +1,16 @@
+Reporte semanal de inventario - Almacén central
+
+Durante la semana se registraron entradas y salidas de material en el almacén central.
+Los movimientos más frecuentes correspondieron a cajas de cartón, cinta adhesiva y etiquetas.
+Cada registro incluye la fecha, el código del producto, la cantidad y una observación breve.
+
+Lunes: se recibieron 120 cajas de cartón y 45 rollos de cinta adhesiva.
+Martes: se enviaron 80 cajas de cartón a la sucursal norte.
+Miércoles: se recibieron 300 etiquetas y se revisó el inventario de la zona B.
+Jueves: se enviaron 60 cajas de cartón y 20 rollos de cinta adhesiva a la sucursal sur.
+Viernes: se hizo el conteo físico y se corrigieron dos diferencias menores.
+
+Observación: la información de este archivo es simulada y se utiliza únicamente
+para probar la compresión y descompresión con códigos de Huffman.
+El archivo contiene letras acentuadas (á, é, í, ó, ú, ñ) para comprobar que el
+programa trabaja correctamente con texto codificado en UTF-8.

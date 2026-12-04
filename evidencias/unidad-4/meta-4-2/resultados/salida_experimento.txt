@@ -1,0 +1,61 @@
+Python 3.14.0
+Repeticiones por busqueda: 101 x 50 llamadas
+
+n=100, escenario=equilibrado, altura=6, construccion mediana=0.10 ms
+  raiz        valor=100    encontrado=True  comparaciones=1      mediana=     126.0 ns promedio=     127.1 ns
+  profundo    valor=200    encontrado=True  comparaciones=7      mediana=     600.0 ns promedio=     603.7 ns
+  inexistente valor=201    encontrado=False comparaciones=7      mediana=     808.0 ns promedio=     802.4 ns
+
+n=100, escenario=aleatorio, altura=10, construccion mediana=0.14 ms
+  raiz        valor=86     encontrado=True  comparaciones=1      mediana=     152.0 ns promedio=     152.1 ns
+  profundo    valor=178    encontrado=True  comparaciones=11     mediana=    1114.0 ns promedio=    1087.6 ns
+  inexistente valor=179    encontrado=False comparaciones=11     mediana=    1100.0 ns promedio=    1136.8 ns
+
+n=100, escenario=degenerado, altura=99, construccion mediana=0.47 ms
+  raiz        valor=2      encontrado=True  comparaciones=1      mediana=     124.0 ns promedio=     126.0 ns
+  profundo    valor=200    encontrado=True  comparaciones=100    mediana=    4462.0 ns promedio=    4833.6 ns
+  inexistente valor=201    encontrado=False comparaciones=100    mediana=    8186.0 ns promedio=    7855.0 ns
+
+n=1000, escenario=equilibrado, altura=9, construccion mediana=1.18 ms
+  raiz        valor=1000   encontrado=True  comparaciones=1      mediana=      96.0 ns promedio=      97.0 ns
+  profundo    valor=2000   encontrado=True  comparaciones=10     mediana=     644.0 ns promedio=     631.5 ns
+  inexistente valor=2001   encontrado=False comparaciones=10     mediana=     540.0 ns promedio=     581.9 ns
+
+n=1000, escenario=aleatorio, altura=20, construccion mediana=1.10 ms
+  raiz        valor=1554   encontrado=True  comparaciones=1      mediana=      80.0 ns promedio=      82.9 ns
+  profundo    valor=1132   encontrado=True  comparaciones=21     mediana=    1554.0 ns promedio=    2144.8 ns
+  inexistente valor=1133   encontrado=False comparaciones=21     mediana=    1378.0 ns promedio=    1510.5 ns
+
+n=1000, escenario=degenerado, altura=999, construccion mediana=25.89 ms
+  raiz        valor=2      encontrado=True  comparaciones=1      mediana=      64.0 ns promedio=      64.8 ns
+  profundo    valor=2000   encontrado=True  comparaciones=1000   mediana=   36688.0 ns promedio=   46678.5 ns
+  inexistente valor=2001   encontrado=False comparaciones=1000   mediana=   39234.0 ns promedio=   54155.0 ns
+
+n=10000, escenario=equilibrado, altura=13, construccion mediana=13.79 ms
+  raiz        valor=10000  encontrado=True  comparaciones=1      mediana=     136.0 ns promedio=     136.2 ns
+  profundo    valor=20000  encontrado=True  comparaciones=14     mediana=     990.0 ns promedio=    1075.7 ns
+  inexistente valor=20001  encontrado=False comparaciones=14     mediana=    1076.0 ns promedio=    1224.1 ns
+
+n=10000, escenario=aleatorio, altura=31, construccion mediana=19.27 ms
+  raiz        valor=7544   encontrado=True  comparaciones=1      mediana=      64.0 ns promedio=      64.7 ns
+  profundo    valor=9544   encontrado=True  comparaciones=32     mediana=    1602.0 ns promedio=    1581.1 ns
+  inexistente valor=9545   encontrado=False comparaciones=32     mediana=    2436.0 ns promedio=    2735.8 ns
+
+n=10000, escenario=degenerado, altura=9999, construccion mediana=2967.34 ms
+  raiz        valor=2      encontrado=True  comparaciones=1      mediana=      62.0 ns promedio=      62.4 ns
+  profundo    valor=20000  encontrado=True  comparaciones=10000  mediana=  428414.0 ns promedio=  467313.5 ns
+  inexistente valor=20001  encontrado=False comparaciones=10000  mediana=  466940.0 ns promedio=  525021.2 ns
+
+Resultados guardados en resultados_arbol.csv
+
+Limite de recursion de Python: 1000
+  degenerado n=  500, altura=  499: inorden recursivo -> correcto; inorden iterativo ordenado -> True
+  degenerado n= 1000, altura=  999: inorden recursivo -> RecursionError; inorden iterativo ordenado -> True
+  degenerado n= 2000, altura= 1999: inorden recursivo -> RecursionError; inorden iterativo ordenado -> True
+
+Memoria por nodo:
+  sys.getsizeof(Nodo con __slots__): 56 bytes (tamano directo, sin contar la clave)
+  sys.getsizeof(entero 20000)      : 28 bytes
+  tracemalloc, 10000 Nodo con __slots__ : 953,696 bytes (95.4 por nodo, incluye la lista que los guarda)
+  tracemalloc, 10000 Nodo sin __slots__ : 1,356,840 bytes (135.7 por nodo, incluye la lista que los guarda)
+  tracemalloc, BST de 10000 nodos (claves ya creadas): 560,088 bytes (56.0 por nodo)

@@ -1,0 +1,7 @@
+registros,modo,capacidad_final,redimensionamientos,repeticiones,tiempo_total_mediana_ms,tiempo_por_insercion_mediana_ns,tiempo_por_insercion_promedio_ns
+100,con_redimensionamiento,160,4,7,0.364,3645.0,3412.6
+100,capacidad_previa,160,0,7,0.244,2437.0,2591.6
+1000,con_redimensionamiento,2560,8,7,3.504,3504.0,3347.0
+1000,capacidad_previa,2560,0,7,1.474,1473.7,1873.0
+10000,con_redimensionamiento,20480,11,7,20.973,2097.3,2159.8
+10000,capacidad_previa,20480,0,7,11.819,1181.8,1251.3

@@ -1,0 +1,4 @@
+escenario,tamano_original,conteo_ms,arbol_ms,codigos_ms,codificacion_ms,decodificacion_ms
+A_repetitivo,1048576,35.146,0.025,0.008,151.052,201.253
+B_texto,1048576,32.588,0.07,0.021,182.738,399.93
+C_uniforme,1048576,33.598,0.341,0.095,194.455,684.783

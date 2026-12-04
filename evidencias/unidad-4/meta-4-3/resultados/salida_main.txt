@@ -1,0 +1,67 @@
+> py main.py escritorio
+Texto: 'ABRACADABRA' (11 bytes)
+
+Frecuencias (orden de la cola inicial):
+         C  byte  67  frecuencia 1
+         D  byte  68  frecuencia 1
+         B  byte  66  frecuencia 2
+         R  byte  82  frecuencia 2
+         A  byte  65  frecuencia 5
+
+Combinaciones:
+  Paso 1: C(1) + D(1) -> N1(2)
+  Paso 2: B(2) + R(2) -> N2(4)
+  Paso 3: N1(2) + N2(4) -> N3(6)
+  Paso 4: A(5) + N3(6) -> N4(11)
+
+Codigos:
+         A  frecuencia 5  codigo 0      bits 5
+         C  frecuencia 1  codigo 100    bits 3
+         D  frecuencia 1  codigo 101    bits 3
+         B  frecuencia 2  codigo 110    bits 6
+         R  frecuencia 2  codigo 111    bits 6
+
+Mensaje codificado: 01101110100010101101110
+Bits originales:    88 (11 bytes x 8)
+Bits codificados:   23
+Bytes empaquetados: 6E 8A DC (3 bytes, 1 bit(s) de relleno)
+Decodificado:       'ABRACADABRA'
+Original == recuperado: True
+Archivo .huff completo: 42 bytes (cabecera y tabla 39, datos 3)
+(codigo de salida: 0)
+
+> py main.py comprimir ejemplo.txt ejemplo.huff
+Archivo original:      ejemplo.txt
+Archivo comprimido:    ejemplo.huff
+Tamano original:       1,011 bytes
+Simbolos distintos:    62
+Bits del mensaje:      4,629 bits (4.579 bits por byte)
+Cabecera + tabla:      324 bytes
+Datos codificados:     579 bytes
+Tamano comprimido:     903 bytes
+Bytes ahorrados:       108
+Reduccion:             10.68 %
+Tiempo:                6.83 ms
+(codigo de salida: 0)
+
+> py main.py descomprimir ejemplo.huff recuperado.txt
+Archivo comprimido:    ejemplo.huff
+Archivo recuperado:    recuperado.txt
+Bytes recuperados:     1,011
+Tiempo:                9.20 ms
+(codigo de salida: 0)
+
+> py main.py verificar ejemplo.txt recuperado.txt
+ejemplo.txt: 1,011 bytes
+recuperado.txt: 1,011 bytes
+Resultado: los archivos son identicos byte por byte.
+(codigo de salida: 0)
+
+> py main.py comprimir no_existe.txt x.huff
+Error: no se encontro el archivo 'no_existe.txt'.
+(codigo de salida: 1)
+
+> py main.py descomprimir ejemplo.txt x.txt
+Error: archivo comprimido invalido (la firma no es HUF1).
+(codigo de salida: 2)
+
