@@ -22,7 +22,7 @@ Primera validación: 4 de diciembre de 2026. Auditoría final de calidad y priva
 | Menú móvil | Completo | Clic abre y cierra, los 5 enlaces son visibles, Escape lo cierra y devuelve el foco al botón, y los enlaces navegan (Reflexión, Unidades). |
 | Enlaces verificados | Completo | `herramientas/verificar_enlaces.py`: 39 páginas, 808 enlaces y recursos locales, sin errores. Además se descargaron por HTTP las 118 URL locales distintas desde un subdirectorio `/M5.2_Soto_Daniel/` (como en GitHub Pages): 118 respuestas 200. Las 39 páginas HTML cargan sin errores de consola. |
 | ZIP generado | Completo | Regenerado tras la auditoría y comprobado con `testzip`. |
-| Listo para GitHub Pages | Completo (sin publicar) | `index.html` en la raíz, `.nojekyll`, rutas relativas probadas desde un subdirectorio, sin compilación, unos 7.6 MB. No se hizo `git push`. |
+| Publicado en GitHub Pages | Completo | Publicado el 4 de diciembre de 2026 en https://daniel-sotodev.github.io/M5.2_Soto_Daniel/ (repositorio público Daniel-SotoDev/M5.2_Soto_Daniel, rama `main`, carpeta raíz). En el sitio publicado: 119 URL locales con respuesta 200 y contenido idéntico al local; 32 de 32 pruebas de clics en Edge correctas. |
 
 ## Pruebas de interacción (clics reales en Edge)
 

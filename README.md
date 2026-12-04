@@ -9,7 +9,8 @@ unidades de la materia, junto con la reflexión final sobre la optimización de 
 
 ## Cómo abrirlo
 
-- **En línea:** se publica con GitHub Pages (ver `PUBLICACION_GITHUB_PAGES.md`).
+- **En línea:** <https://daniel-sotodev.github.io/M5.2_Soto_Daniel/> (GitHub Pages, repositorio
+  <https://github.com/Daniel-SotoDev/M5.2_Soto_Daniel>).
 - **Localmente:** desde esta carpeta ejecuta `py -m http.server 8000` y abre <http://localhost:8000>.
   También se puede abrir `index.html` directamente con doble clic.
 
